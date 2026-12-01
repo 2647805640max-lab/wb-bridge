@@ -1,5 +1,15 @@
 {
   "base": "https://exotic-phoenix-habitat-brands.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-11-30T16:40:32Z"
+  "updated": "2026-12-01T12:13:17Z",
+  "candidates": [
+    {
+      "name": "tailscale",
+      "base": "http://100.84.119.1:8210"
+    },
+    {
+      "name": "tunnel",
+      "base": "https://exotic-phoenix-habitat-brands.trycloudflare.com"
+    }
+  ]
 }
