@@ -1,11 +1,15 @@
 {
-  "base": "http://100.84.119.1:8210",
+  "base": "https://message-coalition-laptops-princess.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-03T14:30:46Z",
+  "updated": "2026-12-03T14:47:21Z",
   "candidates": [
     {
       "name": "tailscale",
       "base": "http://100.84.119.1:8210"
+    },
+    {
+      "name": "tunnel",
+      "base": "https://message-coalition-laptops-princess.trycloudflare.com"
     }
   ]
 }
