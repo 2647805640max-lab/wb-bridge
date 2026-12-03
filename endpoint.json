@@ -1,7 +1,7 @@
 {
-  "base": "https://exotic-phoenix-habitat-brands.trycloudflare.com",
+  "base": "https://mixed-qualified-tax-operator.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-01T12:14:34Z",
+  "updated": "2026-12-03T11:25:47Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://exotic-phoenix-habitat-brands.trycloudflare.com"
+      "base": "https://mixed-qualified-tax-operator.trycloudflare.com"
     }
   ]
 }
