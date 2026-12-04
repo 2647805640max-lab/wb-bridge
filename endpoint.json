@@ -1,7 +1,7 @@
 {
-  "base": "https://message-coalition-laptops-princess.trycloudflare.com",
+  "base": "https://ppc-announcements-started-judgment.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-03T14:47:21Z",
+  "updated": "2026-12-04T11:16:14Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://message-coalition-laptops-princess.trycloudflare.com"
+      "base": "https://ppc-announcements-started-judgment.trycloudflare.com"
     }
   ]
 }
