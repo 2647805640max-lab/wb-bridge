@@ -1,7 +1,7 @@
 {
-  "base": "https://beings-ranking-betting-eternal.trycloudflare.com",
+  "base": "https://divx-primarily-weekends-set.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:37:27Z",
+  "updated": "2026-12-04T20:44:46Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://beings-ranking-betting-eternal.trycloudflare.com"
+      "base": "https://divx-primarily-weekends-set.trycloudflare.com"
     }
   ]
 }
