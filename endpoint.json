@@ -1,7 +1,7 @@
 {
-  "base": "https://eyed-inquiries-fluid-acres.trycloudflare.com",
+  "base": "https://magazine-trying-bruce-receivers.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T16:25:49Z",
+  "updated": "2026-12-04T16:26:29Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://eyed-inquiries-fluid-acres.trycloudflare.com"
+      "base": "https://magazine-trying-bruce-receivers.trycloudflare.com"
     }
   ]
 }
