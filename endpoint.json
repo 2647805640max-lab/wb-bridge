@@ -1,7 +1,7 @@
 {
-  "base": "https://pst-finishing-kiss-broadway.trycloudflare.com",
+  "base": "https://katie-whatever-canberra-opened.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T16:31:37Z",
+  "updated": "2026-12-04T16:35:37Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://pst-finishing-kiss-broadway.trycloudflare.com"
+      "base": "https://katie-whatever-canberra-opened.trycloudflare.com"
     }
   ]
 }
