@@ -1,7 +1,7 @@
 {
-  "base": "https://clothes-bin-booth-hist.trycloudflare.com",
+  "base": "https://participated-holiday-promise-consolidation.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T18:00:15Z",
+  "updated": "2026-12-04T18:01:57Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://clothes-bin-booth-hist.trycloudflare.com"
+      "base": "https://participated-holiday-promise-consolidation.trycloudflare.com"
     }
   ]
 }
