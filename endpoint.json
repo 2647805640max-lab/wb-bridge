@@ -1,7 +1,7 @@
 {
-  "base": "https://removable-rentals-join-beautifully.trycloudflare.com",
+  "base": "https://dress-protection-stayed-yourself.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:28:51Z",
+  "updated": "2026-12-04T19:29:30Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://removable-rentals-join-beautifully.trycloudflare.com"
+      "base": "https://dress-protection-stayed-yourself.trycloudflare.com"
     }
   ]
 }
