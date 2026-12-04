@@ -1,7 +1,7 @@
 {
-  "base": "https://edit-info-descending-impact.trycloudflare.com",
+  "base": "https://alternate-beverage-degrees-amsterdam.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T15:31:53Z",
+  "updated": "2026-12-04T15:36:08Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://edit-info-descending-impact.trycloudflare.com"
+      "base": "https://alternate-beverage-degrees-amsterdam.trycloudflare.com"
     }
   ]
 }
