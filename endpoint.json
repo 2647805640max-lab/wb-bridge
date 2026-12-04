@@ -1,7 +1,7 @@
 {
-  "base": "https://updated-creating-agent-diabetes.trycloudflare.com",
+  "base": "https://louisville-rebound-northern-payday.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T17:48:14Z",
+  "updated": "2026-12-04T17:49:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://updated-creating-agent-diabetes.trycloudflare.com"
+      "base": "https://louisville-rebound-northern-payday.trycloudflare.com"
     }
   ]
 }
