@@ -1,7 +1,7 @@
 {
-  "base": "https://hampton-roy-cole-talent.trycloudflare.com",
+  "base": "https://idle-seeker-identified-murphy.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T22:19:37Z",
+  "updated": "2026-12-04T22:20:32Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://hampton-roy-cole-talent.trycloudflare.com"
+      "base": "https://idle-seeker-identified-murphy.trycloudflare.com"
     }
   ]
 }
