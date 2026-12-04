@@ -1,7 +1,7 @@
 {
-  "base": "https://julian-text-holds-org.trycloudflare.com",
+  "base": "https://webmasters-julian-promising-thread.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T20:51:24Z",
+  "updated": "2026-12-04T20:52:02Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://julian-text-holds-org.trycloudflare.com"
+      "base": "https://webmasters-julian-promising-thread.trycloudflare.com"
     }
   ]
 }
