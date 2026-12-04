@@ -1,7 +1,7 @@
 {
-  "base": "https://cheque-partial-eggs-proudly.trycloudflare.com",
+  "base": "https://eyed-inquiries-fluid-acres.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T16:24:07Z",
+  "updated": "2026-12-04T16:25:49Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://cheque-partial-eggs-proudly.trycloudflare.com"
+      "base": "https://eyed-inquiries-fluid-acres.trycloudflare.com"
     }
   ]
 }
