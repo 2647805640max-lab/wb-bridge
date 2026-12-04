@@ -1,7 +1,7 @@
 {
-  "base": "https://galaxy-hands-cleaning-trainer.trycloudflare.com",
+  "base": "https://except-occupational-plain-technological.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T22:30:16Z",
+  "updated": "2026-12-04T22:31:12Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://galaxy-hands-cleaning-trainer.trycloudflare.com"
+      "base": "https://except-occupational-plain-technological.trycloudflare.com"
     }
   ]
 }
