@@ -1,7 +1,7 @@
 {
-  "base": "https://tend-lions-logos-coordination.trycloudflare.com",
+  "base": "https://toronto-folding-chef-resolution.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T22:22:34Z",
+  "updated": "2026-12-04T22:23:20Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://tend-lions-logos-coordination.trycloudflare.com"
+      "base": "https://toronto-folding-chef-resolution.trycloudflare.com"
     }
   ]
 }
