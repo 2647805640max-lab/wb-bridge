@@ -1,7 +1,7 @@
 {
-  "base": "https://nonprofit-persistent-dealer-gently.trycloudflare.com",
+  "base": "https://experiencing-gear-carter-showers.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T16:10:09Z",
+  "updated": "2026-12-04T16:14:10Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://nonprofit-persistent-dealer-gently.trycloudflare.com"
+      "base": "https://experiencing-gear-carter-showers.trycloudflare.com"
     }
   ]
 }
