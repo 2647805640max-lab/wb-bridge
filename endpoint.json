@@ -1,7 +1,7 @@
 {
-  "base": "https://reflections-seminar-contractor-could.trycloudflare.com",
+  "base": "https://friend-approach-niagara-deutschland.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T20:57:20Z",
+  "updated": "2026-12-04T20:58:00Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://reflections-seminar-contractor-could.trycloudflare.com"
+      "base": "https://friend-approach-niagara-deutschland.trycloudflare.com"
     }
   ]
 }
