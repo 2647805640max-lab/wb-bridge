@@ -1,7 +1,7 @@
 {
-  "base": "https://strategic-signal-eds-chips.trycloudflare.com",
+  "base": "https://ministers-brakes-quoted-communist.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T23:56:29Z",
+  "updated": "2026-12-04T23:57:08Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://strategic-signal-eds-chips.trycloudflare.com"
+      "base": "https://ministers-brakes-quoted-communist.trycloudflare.com"
     }
   ]
 }
