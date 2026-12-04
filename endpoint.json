@@ -1,7 +1,7 @@
 {
-  "base": "https://adaptor-dedicated-river-overcome.trycloudflare.com",
+  "base": "https://hampton-roy-cole-talent.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T21:11:49Z",
+  "updated": "2026-12-04T22:19:37Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://adaptor-dedicated-river-overcome.trycloudflare.com"
+      "base": "https://hampton-roy-cole-talent.trycloudflare.com"
     }
   ]
 }
