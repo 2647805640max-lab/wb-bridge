@@ -1,7 +1,7 @@
 {
-  "base": "https://portable-extraordinary-ing-nextel.trycloudflare.com",
+  "base": "https://miracle-ultimate-attached-distribute.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:19:21Z",
+  "updated": "2026-12-04T19:20:00Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://portable-extraordinary-ing-nextel.trycloudflare.com"
+      "base": "https://miracle-ultimate-attached-distribute.trycloudflare.com"
     }
   ]
 }
