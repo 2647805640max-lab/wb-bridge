@@ -1,7 +1,7 @@
 {
-  "base": "https://bloomberg-bracelet-calcium-trading.trycloudflare.com",
+  "base": "https://civilization-carbon-dover-selective.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:23:58Z",
+  "updated": "2026-12-04T19:24:46Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://bloomberg-bracelet-calcium-trading.trycloudflare.com"
+      "base": "https://civilization-carbon-dover-selective.trycloudflare.com"
     }
   ]
 }
