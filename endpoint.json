@@ -1,7 +1,7 @@
 {
-  "base": "https://revolution-vista-curriculum-cell.trycloudflare.com",
+  "base": "https://cardiff-constitutes-quantitative-shopping.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T17:57:20Z",
+  "updated": "2026-12-04T17:58:01Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://revolution-vista-curriculum-cell.trycloudflare.com"
+      "base": "https://cardiff-constitutes-quantitative-shopping.trycloudflare.com"
     }
   ]
 }
