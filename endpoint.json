@@ -1,7 +1,7 @@
 {
-  "base": "https://recommend-protected-division-license.trycloudflare.com",
+  "base": "https://covering-chan-objective-irrigation.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T15:43:52Z",
+  "updated": "2026-12-04T15:58:41Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://recommend-protected-division-license.trycloudflare.com"
+      "base": "https://covering-chan-objective-irrigation.trycloudflare.com"
     }
   ]
 }
