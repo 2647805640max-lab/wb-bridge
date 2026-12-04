@@ -1,7 +1,7 @@
 {
-  "base": "https://considers-infinite-fixtures-huntington.trycloudflare.com",
+  "base": "https://dosage-skirt-jan-anymore.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:30:11Z",
+  "updated": "2026-12-04T19:32:00Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://considers-infinite-fixtures-huntington.trycloudflare.com"
+      "base": "https://dosage-skirt-jan-anymore.trycloudflare.com"
     }
   ]
 }
