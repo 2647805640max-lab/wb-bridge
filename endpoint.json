@@ -1,7 +1,7 @@
 {
-  "base": "https://further-sentence-mix-material.trycloudflare.com",
+  "base": "https://strategic-signal-eds-chips.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T23:55:40Z",
+  "updated": "2026-12-04T23:56:29Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://further-sentence-mix-material.trycloudflare.com"
+      "base": "https://strategic-signal-eds-chips.trycloudflare.com"
     }
   ]
 }
