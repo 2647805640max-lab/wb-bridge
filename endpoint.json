@@ -1,7 +1,7 @@
 {
-  "base": "https://unions-recipients-massage-del.trycloudflare.com",
+  "base": "https://portable-extraordinary-ing-nextel.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:18:41Z",
+  "updated": "2026-12-04T19:19:21Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://unions-recipients-massage-del.trycloudflare.com"
+      "base": "https://portable-extraordinary-ing-nextel.trycloudflare.com"
     }
   ]
 }
