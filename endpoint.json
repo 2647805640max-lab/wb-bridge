@@ -1,7 +1,7 @@
 {
-  "base": "https://generation-network-small-tied.trycloudflare.com",
+  "base": "https://super-move-ecommerce-letter.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T22:45:27Z",
+  "updated": "2026-12-04T22:46:06Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://generation-network-small-tied.trycloudflare.com"
+      "base": "https://super-move-ecommerce-letter.trycloudflare.com"
     }
   ]
 }
