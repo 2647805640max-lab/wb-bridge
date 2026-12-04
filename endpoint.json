@@ -1,7 +1,7 @@
 {
-  "base": "https://candidates-shade-sunshine-participate.trycloudflare.com",
+  "base": "https://barry-lips-documented-supplemental.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T22:28:09Z",
+  "updated": "2026-12-04T22:28:47Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://candidates-shade-sunshine-participate.trycloudflare.com"
+      "base": "https://barry-lips-documented-supplemental.trycloudflare.com"
     }
   ]
 }
