@@ -1,7 +1,7 @@
 {
-  "base": "https://essay-homeless-arrived-chest.trycloudflare.com",
+  "base": "https://coastal-framed-thousands-mode.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T18:04:36Z",
+  "updated": "2026-12-04T18:05:30Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://essay-homeless-arrived-chest.trycloudflare.com"
+      "base": "https://coastal-framed-thousands-mode.trycloudflare.com"
     }
   ]
 }
