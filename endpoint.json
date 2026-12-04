@@ -1,7 +1,7 @@
 {
-  "base": "https://italic-streaming-moves-appreciate.trycloudflare.com",
+  "base": "https://suggestion-parliament-nelson-eclipse.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T21:06:08Z",
+  "updated": "2026-12-04T21:07:46Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://italic-streaming-moves-appreciate.trycloudflare.com"
+      "base": "https://suggestion-parliament-nelson-eclipse.trycloudflare.com"
     }
   ]
 }
