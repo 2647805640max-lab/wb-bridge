@@ -1,7 +1,7 @@
 {
-  "base": "https://cottages-contractor-dry-donor.trycloudflare.com",
+  "base": "https://pearl-beverly-shown-key.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T20:49:05Z",
+  "updated": "2026-12-04T20:49:43Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://cottages-contractor-dry-donor.trycloudflare.com"
+      "base": "https://pearl-beverly-shown-key.trycloudflare.com"
     }
   ]
 }
