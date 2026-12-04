@@ -1,7 +1,7 @@
 {
-  "base": "https://amenities-extension-flag-merge.trycloudflare.com",
+  "base": "https://calculation-walter-cause-outsourcing.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T20:46:59Z",
+  "updated": "2026-12-04T20:47:48Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://amenities-extension-flag-merge.trycloudflare.com"
+      "base": "https://calculation-walter-cause-outsourcing.trycloudflare.com"
     }
   ]
 }
