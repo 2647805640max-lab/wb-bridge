@@ -1,7 +1,7 @@
 {
-  "base": "https://katie-whatever-canberra-opened.trycloudflare.com",
+  "base": "https://faq-declare-becoming-sullivan.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T16:35:37Z",
+  "updated": "2026-12-04T16:57:18Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://katie-whatever-canberra-opened.trycloudflare.com"
+      "base": "https://faq-declare-becoming-sullivan.trycloudflare.com"
     }
   ]
 }
