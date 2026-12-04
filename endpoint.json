@@ -1,7 +1,7 @@
 {
-  "base": "https://savannah-parental-never-fighter.trycloudflare.com",
+  "base": "https://cheque-partial-eggs-proudly.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T16:22:21Z",
+  "updated": "2026-12-04T16:24:07Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://savannah-parental-never-fighter.trycloudflare.com"
+      "base": "https://cheque-partial-eggs-proudly.trycloudflare.com"
     }
   ]
 }
