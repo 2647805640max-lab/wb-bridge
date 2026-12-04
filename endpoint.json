@@ -1,7 +1,7 @@
 {
-  "base": "https://clock-jungle-delayed-champion.trycloudflare.com",
+  "base": "https://organ-subcommittee-anything-specialty.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T18:06:11Z",
+  "updated": "2026-12-04T18:07:02Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://clock-jungle-delayed-champion.trycloudflare.com"
+      "base": "https://organ-subcommittee-anything-specialty.trycloudflare.com"
     }
   ]
 }
