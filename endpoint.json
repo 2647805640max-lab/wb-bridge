@@ -1,7 +1,7 @@
 {
-  "base": "https://sized-entering-mainly-carnival.trycloudflare.com",
+  "base": "https://galaxy-hands-cleaning-trainer.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T22:29:26Z",
+  "updated": "2026-12-04T22:30:16Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://sized-entering-mainly-carnival.trycloudflare.com"
+      "base": "https://galaxy-hands-cleaning-trainer.trycloudflare.com"
     }
   ]
 }
