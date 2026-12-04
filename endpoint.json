@@ -1,7 +1,7 @@
 {
-  "base": "https://participated-holiday-promise-consolidation.trycloudflare.com",
+  "base": "https://ate-locale-dangerous-twins.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T18:01:57Z",
+  "updated": "2026-12-04T18:03:43Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://participated-holiday-promise-consolidation.trycloudflare.com"
+      "base": "https://ate-locale-dangerous-twins.trycloudflare.com"
     }
   ]
 }
