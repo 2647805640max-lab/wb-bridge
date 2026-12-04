@@ -1,7 +1,7 @@
 {
-  "base": "https://ministers-brakes-quoted-communist.trycloudflare.com",
+  "base": "https://wooden-arrangements-ralph-loaded.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T23:57:08Z",
+  "updated": "2026-12-04T23:57:46Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://ministers-brakes-quoted-communist.trycloudflare.com"
+      "base": "https://wooden-arrangements-ralph-loaded.trycloudflare.com"
     }
   ]
 }
