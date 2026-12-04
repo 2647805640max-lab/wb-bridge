@@ -1,7 +1,7 @@
 {
-  "base": "https://covering-chan-objective-irrigation.trycloudflare.com",
+  "base": "https://guided-socket-outreach-rabbit.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T15:58:41Z",
+  "updated": "2026-12-04T16:09:23Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://covering-chan-objective-irrigation.trycloudflare.com"
+      "base": "https://guided-socket-outreach-rabbit.trycloudflare.com"
     }
   ]
 }
