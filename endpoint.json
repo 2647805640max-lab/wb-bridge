@@ -1,7 +1,7 @@
 {
-  "base": "https://listed-showed-council-heater.trycloudflare.com",
+  "base": "https://reactions-fired-consider-qld.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T12:01:42Z",
+  "updated": "2026-12-04T12:05:41Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://listed-showed-council-heater.trycloudflare.com"
+      "base": "https://reactions-fired-consider-qld.trycloudflare.com"
     }
   ]
 }
