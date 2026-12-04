@@ -1,7 +1,7 @@
 {
-  "base": "https://presented-ebooks-dramatic-pike.trycloudflare.com",
+  "base": "https://elevation-logical-characteristic-rendered.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T22:25:50Z",
+  "updated": "2026-12-04T22:27:31Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://presented-ebooks-dramatic-pike.trycloudflare.com"
+      "base": "https://elevation-logical-characteristic-rendered.trycloudflare.com"
     }
   ]
 }
