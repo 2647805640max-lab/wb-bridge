@@ -1,7 +1,7 @@
 {
-  "base": "https://imagination-winds-stops-amenities.trycloudflare.com",
+  "base": "https://chose-asian-surfing-contracts.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T18:09:19Z",
+  "updated": "2026-12-04T19:17:50Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://imagination-winds-stops-amenities.trycloudflare.com"
+      "base": "https://chose-asian-surfing-contracts.trycloudflare.com"
     }
   ]
 }
