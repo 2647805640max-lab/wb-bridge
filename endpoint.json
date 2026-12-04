@@ -1,7 +1,7 @@
 {
-  "base": "https://magazine-trying-bruce-receivers.trycloudflare.com",
+  "base": "https://pst-finishing-kiss-broadway.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T16:26:29Z",
+  "updated": "2026-12-04T16:31:37Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://magazine-trying-bruce-receivers.trycloudflare.com"
+      "base": "https://pst-finishing-kiss-broadway.trycloudflare.com"
     }
   ]
 }
