@@ -1,7 +1,7 @@
 {
-  "base": "https://collecting-gotta-discrimination-overhead.trycloudflare.com",
+  "base": "https://newest-skiing-layout-sender.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:34:31Z",
+  "updated": "2026-12-04T19:35:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://collecting-gotta-discrimination-overhead.trycloudflare.com"
+      "base": "https://newest-skiing-layout-sender.trycloudflare.com"
     }
   ]
 }
