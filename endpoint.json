@@ -1,7 +1,7 @@
 {
-  "base": "https://idle-seeker-identified-murphy.trycloudflare.com",
+  "base": "https://captain-most-migration-exclusively.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T22:20:32Z",
+  "updated": "2026-12-04T22:21:34Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://idle-seeker-identified-murphy.trycloudflare.com"
+      "base": "https://captain-most-migration-exclusively.trycloudflare.com"
     }
   ]
 }
