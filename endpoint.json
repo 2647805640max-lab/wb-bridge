@@ -1,7 +1,7 @@
 {
-  "base": "https://scripting-mac-folk-chances.trycloudflare.com",
+  "base": "https://amenities-extension-flag-merge.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T20:46:03Z",
+  "updated": "2026-12-04T20:46:59Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://scripting-mac-folk-chances.trycloudflare.com"
+      "base": "https://amenities-extension-flag-merge.trycloudflare.com"
     }
   ]
 }
