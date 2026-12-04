@@ -1,7 +1,7 @@
 {
-  "base": "https://wallpaper-tuesday-scripts-outputs.trycloudflare.com",
+  "base": "https://revolution-vista-curriculum-cell.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T17:55:39Z",
+  "updated": "2026-12-04T17:57:20Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://wallpaper-tuesday-scripts-outputs.trycloudflare.com"
+      "base": "https://revolution-vista-curriculum-cell.trycloudflare.com"
     }
   ]
 }
