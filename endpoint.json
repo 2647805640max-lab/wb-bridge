@@ -1,7 +1,7 @@
 {
-  "base": "https://track-bracelet-organize-pushing.trycloudflare.com",
+  "base": "https://boot-joining-thumbnails-kent.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T20:53:20Z",
+  "updated": "2026-12-04T20:53:58Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://track-bracelet-organize-pushing.trycloudflare.com"
+      "base": "https://boot-joining-thumbnails-kent.trycloudflare.com"
     }
   ]
 }
