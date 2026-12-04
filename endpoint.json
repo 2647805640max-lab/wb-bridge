@@ -1,7 +1,7 @@
 {
-  "base": "https://guided-socket-outreach-rabbit.trycloudflare.com",
+  "base": "https://nonprofit-persistent-dealer-gently.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T16:09:23Z",
+  "updated": "2026-12-04T16:10:09Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://guided-socket-outreach-rabbit.trycloudflare.com"
+      "base": "https://nonprofit-persistent-dealer-gently.trycloudflare.com"
     }
   ]
 }
