@@ -1,7 +1,7 @@
 {
-  "base": "https://dress-protection-stayed-yourself.trycloudflare.com",
+  "base": "https://considers-infinite-fixtures-huntington.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:29:30Z",
+  "updated": "2026-12-04T19:30:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://dress-protection-stayed-yourself.trycloudflare.com"
+      "base": "https://considers-infinite-fixtures-huntington.trycloudflare.com"
     }
   ]
 }
