@@ -1,7 +1,7 @@
 {
-  "base": "https://mpeg-promo-dallas-removal.trycloudflare.com",
+  "base": "https://italic-streaming-moves-appreciate.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T21:05:11Z",
+  "updated": "2026-12-04T21:06:08Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://mpeg-promo-dallas-removal.trycloudflare.com"
+      "base": "https://italic-streaming-moves-appreciate.trycloudflare.com"
     }
   ]
 }
