@@ -1,7 +1,7 @@
 {
-  "base": "https://changed-bandwidth-mustang-ecology.trycloudflare.com",
+  "base": "https://continuing-router-beach-disclosure.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T17:58:51Z",
+  "updated": "2026-12-04T17:59:31Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://changed-bandwidth-mustang-ecology.trycloudflare.com"
+      "base": "https://continuing-router-beach-disclosure.trycloudflare.com"
     }
   ]
 }
