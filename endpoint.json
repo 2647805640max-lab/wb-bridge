@@ -1,7 +1,7 @@
 {
-  "base": "https://organ-subcommittee-anything-specialty.trycloudflare.com",
+  "base": "https://seeks-landscape-receive-verification.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T18:07:02Z",
+  "updated": "2026-12-04T18:07:41Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://organ-subcommittee-anything-specialty.trycloudflare.com"
+      "base": "https://seeks-landscape-receive-verification.trycloudflare.com"
     }
   ]
 }
