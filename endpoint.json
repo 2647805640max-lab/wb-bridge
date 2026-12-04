@@ -1,7 +1,7 @@
 {
-  "base": "https://lookup-trademarks-introduced-cycle.trycloudflare.com",
+  "base": "https://beings-ranking-betting-eternal.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:35:50Z",
+  "updated": "2026-12-04T19:37:27Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://lookup-trademarks-introduced-cycle.trycloudflare.com"
+      "base": "https://beings-ranking-betting-eternal.trycloudflare.com"
     }
   ]
 }
