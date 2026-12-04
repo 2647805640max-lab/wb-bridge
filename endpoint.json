@@ -1,7 +1,7 @@
 {
-  "base": "https://where-looking-guarantee-trivia.trycloudflare.com",
+  "base": "https://ensemble-hydraulic-slow-six.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T20:59:30Z",
+  "updated": "2026-12-04T21:00:10Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://where-looking-guarantee-trivia.trycloudflare.com"
+      "base": "https://ensemble-hydraulic-slow-six.trycloudflare.com"
     }
   ]
 }
