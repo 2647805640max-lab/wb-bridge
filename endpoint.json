@@ -1,7 +1,7 @@
 {
-  "base": "https://barry-lips-documented-supplemental.trycloudflare.com",
+  "base": "https://sized-entering-mainly-carnival.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T22:28:47Z",
+  "updated": "2026-12-04T22:29:26Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://barry-lips-documented-supplemental.trycloudflare.com"
+      "base": "https://sized-entering-mainly-carnival.trycloudflare.com"
     }
   ]
 }
