@@ -1,7 +1,7 @@
 {
-  "base": "https://cardiff-constitutes-quantitative-shopping.trycloudflare.com",
+  "base": "https://changed-bandwidth-mustang-ecology.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T17:58:01Z",
+  "updated": "2026-12-04T17:58:51Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://cardiff-constitutes-quantitative-shopping.trycloudflare.com"
+      "base": "https://changed-bandwidth-mustang-ecology.trycloudflare.com"
     }
   ]
 }
