@@ -1,7 +1,7 @@
 {
-  "base": "https://continuing-router-beach-disclosure.trycloudflare.com",
+  "base": "https://clothes-bin-booth-hist.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T17:59:31Z",
+  "updated": "2026-12-04T18:00:15Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://continuing-router-beach-disclosure.trycloudflare.com"
+      "base": "https://clothes-bin-booth-hist.trycloudflare.com"
     }
   ]
 }
