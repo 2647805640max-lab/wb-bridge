@@ -1,7 +1,7 @@
 {
-  "base": "https://except-occupational-plain-technological.trycloudflare.com",
+  "base": "https://gifts-retreat-shadow-restricted.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T22:31:12Z",
+  "updated": "2026-12-04T22:41:35Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://except-occupational-plain-technological.trycloudflare.com"
+      "base": "https://gifts-retreat-shadow-restricted.trycloudflare.com"
     }
   ]
 }
