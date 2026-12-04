@@ -1,7 +1,7 @@
 {
-  "base": "https://licensed-slim-laser-scripting.trycloudflare.com",
+  "base": "https://cove-library-progress-themes.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T22:46:55Z",
+  "updated": "2026-12-04T23:53:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://licensed-slim-laser-scripting.trycloudflare.com"
+      "base": "https://cove-library-progress-themes.trycloudflare.com"
     }
   ]
 }
