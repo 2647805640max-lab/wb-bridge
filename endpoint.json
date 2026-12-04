@@ -1,7 +1,7 @@
 {
-  "base": "https://streaming-remove-hills-recognised.trycloudflare.com",
+  "base": "https://cottages-contractor-dry-donor.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T20:48:26Z",
+  "updated": "2026-12-04T20:49:05Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://streaming-remove-hills-recognised.trycloudflare.com"
+      "base": "https://cottages-contractor-dry-donor.trycloudflare.com"
     }
   ]
 }
