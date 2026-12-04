@@ -1,7 +1,7 @@
 {
-  "base": "https://mails-pioneer-pay-sims.trycloudflare.com",
+  "base": "https://forth-phys-sailing-ethics.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:25:24Z",
+  "updated": "2026-12-04T19:26:04Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://mails-pioneer-pay-sims.trycloudflare.com"
+      "base": "https://forth-phys-sailing-ethics.trycloudflare.com"
     }
   ]
 }
