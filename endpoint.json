@@ -1,7 +1,7 @@
 {
-  "base": "https://say-spirit-outcomes-cooking.trycloudflare.com",
+  "base": "https://voices-ftp-plasma-measurements.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:22:10Z",
+  "updated": "2026-12-04T19:23:09Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://say-spirit-outcomes-cooking.trycloudflare.com"
+      "base": "https://voices-ftp-plasma-measurements.trycloudflare.com"
     }
   ]
 }
