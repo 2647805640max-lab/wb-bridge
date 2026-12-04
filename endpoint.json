@@ -1,7 +1,7 @@
 {
-  "base": "https://ended-vampire-shipment-making.trycloudflare.com",
+  "base": "https://imagination-winds-stops-amenities.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T18:08:34Z",
+  "updated": "2026-12-04T18:09:19Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://ended-vampire-shipment-making.trycloudflare.com"
+      "base": "https://imagination-winds-stops-amenities.trycloudflare.com"
     }
   ]
 }
