@@ -1,7 +1,7 @@
 {
-  "base": "https://united-queensland-essay-rest.trycloudflare.com",
+  "base": "https://presented-ebooks-dramatic-pike.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T22:24:08Z",
+  "updated": "2026-12-04T22:25:50Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://united-queensland-essay-rest.trycloudflare.com"
+      "base": "https://presented-ebooks-dramatic-pike.trycloudflare.com"
     }
   ]
 }
