@@ -1,7 +1,7 @@
 {
-  "base": "https://ipod-anyway-months-stunning.trycloudflare.com",
+  "base": "https://say-spirit-outcomes-cooking.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:21:31Z",
+  "updated": "2026-12-04T19:22:10Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://ipod-anyway-months-stunning.trycloudflare.com"
+      "base": "https://say-spirit-outcomes-cooking.trycloudflare.com"
     }
   ]
 }
