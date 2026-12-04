@@ -1,7 +1,7 @@
 {
-  "base": "https://mirrors-space-requests-looksmart.trycloudflare.com",
+  "base": "https://removable-rentals-join-beautifully.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:27:51Z",
+  "updated": "2026-12-04T19:28:51Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://mirrors-space-requests-looksmart.trycloudflare.com"
+      "base": "https://removable-rentals-join-beautifully.trycloudflare.com"
     }
   ]
 }
