@@ -1,7 +1,7 @@
 {
-  "base": "https://increases-horn-phases-else.trycloudflare.com",
+  "base": "https://listed-showed-council-heater.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T11:38:54Z",
+  "updated": "2026-12-04T12:01:42Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://increases-horn-phases-else.trycloudflare.com"
+      "base": "https://listed-showed-council-heater.trycloudflare.com"
     }
   ]
 }
