@@ -1,7 +1,7 @@
 {
-  "base": "https://cove-library-progress-themes.trycloudflare.com",
+  "base": "https://further-sentence-mix-material.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T23:53:54Z",
+  "updated": "2026-12-04T23:55:40Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://cove-library-progress-themes.trycloudflare.com"
+      "base": "https://further-sentence-mix-material.trycloudflare.com"
     }
   ]
 }
