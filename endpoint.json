@@ -1,7 +1,7 @@
 {
-  "base": "https://ppc-announcements-started-judgment.trycloudflare.com",
+  "base": "https://music-attractive-got-exhibitions.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T11:16:14Z",
+  "updated": "2026-12-04T11:37:56Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://ppc-announcements-started-judgment.trycloudflare.com"
+      "base": "https://music-attractive-got-exhibitions.trycloudflare.com"
     }
   ]
 }
