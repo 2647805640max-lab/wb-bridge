@@ -1,7 +1,7 @@
 {
-  "base": "https://computers-specify-yoga-jack.trycloudflare.com",
+  "base": "https://sharon-blues-ancient-hypothetical.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T23:58:55Z",
+  "updated": "2026-12-04T23:59:33Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://computers-specify-yoga-jack.trycloudflare.com"
+      "base": "https://sharon-blues-ancient-hypothetical.trycloudflare.com"
     }
   ]
 }
