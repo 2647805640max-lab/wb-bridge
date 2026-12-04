@@ -1,7 +1,7 @@
 {
-  "base": "https://wish-brought-locations-mall.trycloudflare.com",
+  "base": "https://tourism-joshua-shows-package.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T20:55:40Z",
+  "updated": "2026-12-04T20:56:41Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://wish-brought-locations-mall.trycloudflare.com"
+      "base": "https://tourism-joshua-shows-package.trycloudflare.com"
     }
   ]
 }
