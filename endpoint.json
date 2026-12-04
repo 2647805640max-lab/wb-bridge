@@ -1,7 +1,7 @@
 {
-  "base": "https://forth-phys-sailing-ethics.trycloudflare.com",
+  "base": "https://mirrors-space-requests-looksmart.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T19:26:04Z",
+  "updated": "2026-12-04T19:27:51Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://forth-phys-sailing-ethics.trycloudflare.com"
+      "base": "https://mirrors-space-requests-looksmart.trycloudflare.com"
     }
   ]
 }
