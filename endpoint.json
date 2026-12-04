@@ -1,7 +1,7 @@
 {
-  "base": "https://occupations-sculpture-compressed-supporters.trycloudflare.com",
+  "base": "https://auburn-deeply-proved-going.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-04T21:09:28Z",
+  "updated": "2026-12-04T21:10:09Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://occupations-sculpture-compressed-supporters.trycloudflare.com"
+      "base": "https://auburn-deeply-proved-going.trycloudflare.com"
     }
   ]
 }
