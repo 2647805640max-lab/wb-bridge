@@ -1,7 +1,7 @@
 {
-  "base": "https://semester-lancaster-talk-this.trycloudflare.com",
+  "base": "https://monsters-moon-mart-arena.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T16:16:54Z",
+  "updated": "2026-12-05T16:17:38Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://semester-lancaster-talk-this.trycloudflare.com"
+      "base": "https://monsters-moon-mart-arena.trycloudflare.com"
     }
   ]
 }
