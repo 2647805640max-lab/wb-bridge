@@ -1,7 +1,7 @@
 {
-  "base": "https://earrings-ministries-alliance-retailers.trycloudflare.com",
+  "base": "https://semester-lancaster-talk-this.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T16:16:11Z",
+  "updated": "2026-12-05T16:16:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://earrings-ministries-alliance-retailers.trycloudflare.com"
+      "base": "https://semester-lancaster-talk-this.trycloudflare.com"
     }
   ]
 }
