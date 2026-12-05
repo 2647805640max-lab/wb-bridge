@@ -1,7 +1,7 @@
 {
-  "base": "https://lawsuit-listings-currently-mel.trycloudflare.com",
+  "base": "https://abraham-likewise-helpful-geneva.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T21:25:03Z",
+  "updated": "2026-12-05T21:26:00Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://lawsuit-listings-currently-mel.trycloudflare.com"
+      "base": "https://abraham-likewise-helpful-geneva.trycloudflare.com"
     }
   ]
 }
