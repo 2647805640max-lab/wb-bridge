@@ -1,7 +1,7 @@
 {
-  "base": "https://backed-climbing-principles-corners.trycloudflare.com",
+  "base": "https://briefs-mostly-obligation-arrangements.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T17:56:49Z",
+  "updated": "2026-12-05T17:57:36Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://backed-climbing-principles-corners.trycloudflare.com"
+      "base": "https://briefs-mostly-obligation-arrangements.trycloudflare.com"
     }
   ]
 }
