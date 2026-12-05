@@ -1,7 +1,7 @@
 {
-  "base": "https://electron-band-personals-voices.trycloudflare.com",
+  "base": "https://grew-period-contains-ebony.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T09:03:35Z",
+  "updated": "2026-12-05T09:13:56Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://electron-band-personals-voices.trycloudflare.com"
+      "base": "https://grew-period-contains-ebony.trycloudflare.com"
     }
   ]
 }
