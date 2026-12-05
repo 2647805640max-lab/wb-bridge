@@ -1,7 +1,7 @@
 {
-  "base": "https://accordingly-ryan-cycles-appeared.trycloudflare.com",
+  "base": "https://beam-und-ferry-jeans.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T10:15:11Z",
+  "updated": "2026-12-05T10:16:39Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://accordingly-ryan-cycles-appeared.trycloudflare.com"
+      "base": "https://beam-und-ferry-jeans.trycloudflare.com"
     }
   ]
 }
