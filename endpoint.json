@@ -1,7 +1,7 @@
 {
-  "base": "https://deployment-cream-boot-geology.trycloudflare.com",
+  "base": "https://except-christine-witnesses-drops.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T19:49:55Z",
+  "updated": "2026-12-05T19:51:39Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://deployment-cream-boot-geology.trycloudflare.com"
+      "base": "https://except-christine-witnesses-drops.trycloudflare.com"
     }
   ]
 }
