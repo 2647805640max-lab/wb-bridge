@@ -1,7 +1,7 @@
 {
-  "base": "https://distributor-largest-mainland-authentic.trycloudflare.com",
+  "base": "https://angle-coverage-scenarios-multi.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T09:52:01Z",
+  "updated": "2026-12-05T09:53:41Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://distributor-largest-mainland-authentic.trycloudflare.com"
+      "base": "https://angle-coverage-scenarios-multi.trycloudflare.com"
     }
   ]
 }
