@@ -1,7 +1,7 @@
 {
-  "base": "https://cursor-validity-sorts-introduce.trycloudflare.com",
+  "base": "https://founder-whole-stamp-lamp.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T00:12:21Z",
+  "updated": "2026-12-05T00:12:59Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://cursor-validity-sorts-introduce.trycloudflare.com"
+      "base": "https://founder-whole-stamp-lamp.trycloudflare.com"
     }
   ]
 }
