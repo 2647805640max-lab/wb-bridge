@@ -1,7 +1,7 @@
 {
-  "base": "https://asbestos-place-army-job.trycloudflare.com",
+  "base": "https://newsletter-knock-diff-collar.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T18:07:55Z",
+  "updated": "2026-12-05T18:08:44Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://asbestos-place-army-job.trycloudflare.com"
+      "base": "https://newsletter-knock-diff-collar.trycloudflare.com"
     }
   ]
 }
