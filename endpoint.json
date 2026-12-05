@@ -1,7 +1,7 @@
 {
-  "base": "https://sociology-faces-mart-nicholas.trycloudflare.com",
+  "base": "https://machine-relation-jeff-albuquerque.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:47:03Z",
+  "updated": "2026-12-05T22:48:43Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://sociology-faces-mart-nicholas.trycloudflare.com"
+      "base": "https://machine-relation-jeff-albuquerque.trycloudflare.com"
     }
   ]
 }
