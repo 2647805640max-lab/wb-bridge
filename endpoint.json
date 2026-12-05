@@ -1,7 +1,7 @@
 {
-  "base": "https://meat-considering-satellite-baseball.trycloudflare.com",
+  "base": "https://sail-clients-importantly-imports.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T03:37:20Z",
+  "updated": "2026-12-05T03:38:00Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://meat-considering-satellite-baseball.trycloudflare.com"
+      "base": "https://sail-clients-importantly-imports.trycloudflare.com"
     }
   ]
 }
