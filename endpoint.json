@@ -1,7 +1,7 @@
 {
-  "base": "https://concerned-partially-builder-wave.trycloudflare.com",
+  "base": "https://actors-kent-stays-attributes.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T04:00:19Z",
+  "updated": "2026-12-05T04:01:10Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://concerned-partially-builder-wave.trycloudflare.com"
+      "base": "https://actors-kent-stays-attributes.trycloudflare.com"
     }
   ]
 }
