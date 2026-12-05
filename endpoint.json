@@ -1,7 +1,7 @@
 {
-  "base": "https://scientist-fusion-region-pizza.trycloudflare.com",
+  "base": "https://cluster-brass-specification-acceptance.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:53:35Z",
+  "updated": "2026-12-05T22:54:13Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://scientist-fusion-region-pizza.trycloudflare.com"
+      "base": "https://cluster-brass-specification-acceptance.trycloudflare.com"
     }
   ]
 }
