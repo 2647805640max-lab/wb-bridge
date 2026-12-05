@@ -1,7 +1,7 @@
 {
-  "base": "https://scene-street-balance-suites.trycloudflare.com",
+  "base": "https://patterns-breathing-exchange-encoding.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T16:33:50Z",
+  "updated": "2026-12-05T16:37:52Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://scene-street-balance-suites.trycloudflare.com"
+      "base": "https://patterns-breathing-exchange-encoding.trycloudflare.com"
     }
   ]
 }
