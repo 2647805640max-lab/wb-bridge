@@ -1,7 +1,7 @@
 {
-  "base": "https://electro-stream-aging-concept.trycloudflare.com",
+  "base": "https://rug-semester-mile-modern.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T18:09:32Z",
+  "updated": "2026-12-05T18:10:29Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://electro-stream-aging-concept.trycloudflare.com"
+      "base": "https://rug-semester-mile-modern.trycloudflare.com"
     }
   ]
 }
