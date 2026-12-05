@@ -1,7 +1,7 @@
 {
-  "base": "https://sun-disposal-regulatory-river.trycloudflare.com",
+  "base": "https://outline-britannica-products-teenage.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T20:05:20Z",
+  "updated": "2026-12-05T20:06:00Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://sun-disposal-regulatory-river.trycloudflare.com"
+      "base": "https://outline-britannica-products-teenage.trycloudflare.com"
     }
   ]
 }
