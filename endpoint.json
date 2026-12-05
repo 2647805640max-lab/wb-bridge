@@ -1,7 +1,7 @@
 {
-  "base": "https://regime-benefit-outdoor-gonna.trycloudflare.com",
+  "base": "https://scientist-fusion-region-pizza.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:52:55Z",
+  "updated": "2026-12-05T22:53:35Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://regime-benefit-outdoor-gonna.trycloudflare.com"
+      "base": "https://scientist-fusion-region-pizza.trycloudflare.com"
     }
   ]
 }
