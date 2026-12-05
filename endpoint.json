@@ -1,7 +1,7 @@
 {
-  "base": "https://limited-brakes-stadium-older.trycloudflare.com",
+  "base": "https://considerations-coupled-bathroom-opinions.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T07:38:15Z",
+  "updated": "2026-12-05T07:38:55Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://limited-brakes-stadium-older.trycloudflare.com"
+      "base": "https://considerations-coupled-bathroom-opinions.trycloudflare.com"
     }
   ]
 }
