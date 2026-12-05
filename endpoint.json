@@ -1,7 +1,7 @@
 {
-  "base": "https://dan-connecticut-drove-remembered.trycloudflare.com",
+  "base": "https://occurrence-gerald-locate-classes.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T12:21:49Z",
+  "updated": "2026-12-05T12:23:30Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://dan-connecticut-drove-remembered.trycloudflare.com"
+      "base": "https://occurrence-gerald-locate-classes.trycloudflare.com"
     }
   ]
 }
