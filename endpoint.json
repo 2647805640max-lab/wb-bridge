@@ -1,7 +1,7 @@
 {
-  "base": "https://neither-logical-wax-hiking.trycloudflare.com",
+  "base": "https://meyer-calgary-fun-fridge.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T18:00:28Z",
+  "updated": "2026-12-05T18:01:41Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://neither-logical-wax-hiking.trycloudflare.com"
+      "base": "https://meyer-calgary-fun-fridge.trycloudflare.com"
     }
   ]
 }
