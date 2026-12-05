@@ -1,7 +1,7 @@
 {
-  "base": "https://conduct-code-chevy-civilian.trycloudflare.com",
+  "base": "https://ted-civilian-running-poly.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T18:13:48Z",
+  "updated": "2026-12-05T18:15:10Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://conduct-code-chevy-civilian.trycloudflare.com"
+      "base": "https://ted-civilian-running-poly.trycloudflare.com"
     }
   ]
 }
