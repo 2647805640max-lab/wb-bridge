@@ -1,7 +1,7 @@
 {
-  "base": "https://idaho-democratic-experts-rebel.trycloudflare.com",
+  "base": "https://scene-street-balance-suites.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T16:33:11Z",
+  "updated": "2026-12-05T16:33:50Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://idaho-democratic-experts-rebel.trycloudflare.com"
+      "base": "https://scene-street-balance-suites.trycloudflare.com"
     }
   ]
 }
