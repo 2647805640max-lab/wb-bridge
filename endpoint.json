@@ -1,7 +1,7 @@
 {
-  "base": "https://enough-kent-blast-genesis.trycloudflare.com",
+  "base": "https://produced-maple-locks-ceo.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T01:39:12Z",
+  "updated": "2026-12-05T01:39:52Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://enough-kent-blast-genesis.trycloudflare.com"
+      "base": "https://produced-maple-locks-ceo.trycloudflare.com"
     }
   ]
 }
