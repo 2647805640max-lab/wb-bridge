@@ -1,7 +1,7 @@
 {
-  "base": "https://hazards-wifi-identical-tier.trycloudflare.com",
+  "base": "https://fun-habits-supply-psychiatry.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T08:39:38Z",
+  "updated": "2026-12-05T08:40:29Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://hazards-wifi-identical-tier.trycloudflare.com"
+      "base": "https://fun-habits-supply-psychiatry.trycloudflare.com"
     }
   ]
 }
