@@ -1,7 +1,7 @@
 {
-  "base": "https://bristol-diet-installing-shipments.trycloudflare.com",
+  "base": "https://oldest-guitars-listen-excellent.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T01:27:14Z",
+  "updated": "2026-12-05T01:27:52Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://bristol-diet-installing-shipments.trycloudflare.com"
+      "base": "https://oldest-guitars-listen-excellent.trycloudflare.com"
     }
   ]
 }
