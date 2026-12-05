@@ -1,7 +1,7 @@
 {
-  "base": "https://buffalo-computational-children-available.trycloudflare.com",
+  "base": "https://latino-liability-celebrities-junction.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:57:37Z",
+  "updated": "2026-12-05T22:59:08Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://buffalo-computational-children-available.trycloudflare.com"
+      "base": "https://latino-liability-celebrities-junction.trycloudflare.com"
     }
   ]
 }
