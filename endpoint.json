@@ -1,7 +1,7 @@
 {
-  "base": "https://medical-amy-cottage-expanded.trycloudflare.com",
+  "base": "https://savings-band-starting-melissa.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T09:40:51Z",
+  "updated": "2026-12-05T09:51:22Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://medical-amy-cottage-expanded.trycloudflare.com"
+      "base": "https://savings-band-starting-melissa.trycloudflare.com"
     }
   ]
 }
