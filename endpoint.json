@@ -1,7 +1,7 @@
 {
-  "base": "https://random-detection-graduates-analysis.trycloudflare.com",
+  "base": "https://packets-incurred-monthly-posted.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T05:56:52Z",
+  "updated": "2026-12-05T06:01:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://random-detection-graduates-analysis.trycloudflare.com"
+      "base": "https://packets-incurred-monthly-posted.trycloudflare.com"
     }
   ]
 }
