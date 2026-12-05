@@ -1,7 +1,7 @@
 {
-  "base": "https://growth-matching-automatic-geneva.trycloudflare.com",
+  "base": "https://poem-chance-kissing-directors.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T12:24:16Z",
+  "updated": "2026-12-05T12:46:52Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://growth-matching-automatic-geneva.trycloudflare.com"
+      "base": "https://poem-chance-kissing-directors.trycloudflare.com"
     }
   ]
 }
