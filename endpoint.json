@@ -1,7 +1,7 @@
 {
-  "base": "https://gmc-pharmacology-excel-durham.trycloudflare.com",
+  "base": "https://accessories-faced-are-brunette.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T06:29:29Z",
+  "updated": "2026-12-05T06:30:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://gmc-pharmacology-excel-durham.trycloudflare.com"
+      "base": "https://accessories-faced-are-brunette.trycloudflare.com"
     }
   ]
 }
