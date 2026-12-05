@@ -1,7 +1,7 @@
 {
-  "base": "https://blowing-edt-reach-look.trycloudflare.com",
+  "base": "https://potentially-eds-ping-wishes.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T16:06:36Z",
+  "updated": "2026-12-05T16:07:38Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://blowing-edt-reach-look.trycloudflare.com"
+      "base": "https://potentially-eds-ping-wishes.trycloudflare.com"
     }
   ]
 }
