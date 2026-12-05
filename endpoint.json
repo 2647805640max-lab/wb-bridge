@@ -1,7 +1,7 @@
 {
-  "base": "https://stuffed-peter-berkeley-satisfactory.trycloudflare.com",
+  "base": "https://rover-dodge-neo-strikes.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T04:09:56Z",
+  "updated": "2026-12-05T04:11:27Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://stuffed-peter-berkeley-satisfactory.trycloudflare.com"
+      "base": "https://rover-dodge-neo-strikes.trycloudflare.com"
     }
   ]
 }
