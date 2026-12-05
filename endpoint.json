@@ -1,7 +1,7 @@
 {
-  "base": "https://packets-incurred-monthly-posted.trycloudflare.com",
+  "base": "https://imports-elizabeth-identification-confidence.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T06:01:54Z",
+  "updated": "2026-12-05T06:02:41Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://packets-incurred-monthly-posted.trycloudflare.com"
+      "base": "https://imports-elizabeth-identification-confidence.trycloudflare.com"
     }
   ]
 }
