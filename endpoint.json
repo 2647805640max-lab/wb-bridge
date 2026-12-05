@@ -1,7 +1,7 @@
 {
-  "base": "https://editorial-fleet-vegetable-isolated.trycloudflare.com",
+  "base": "https://nicole-cowboy-tiffany-universities.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:43:59Z",
+  "updated": "2026-12-05T22:44:38Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://editorial-fleet-vegetable-isolated.trycloudflare.com"
+      "base": "https://nicole-cowboy-tiffany-universities.trycloudflare.com"
     }
   ]
 }
