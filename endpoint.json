@@ -1,7 +1,7 @@
 {
-  "base": "https://personal-criticism-bubble-jet.trycloudflare.com",
+  "base": "https://recruiting-shelf-vintage-facing.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T21:23:35Z",
+  "updated": "2026-12-05T21:24:24Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://personal-criticism-bubble-jet.trycloudflare.com"
+      "base": "https://recruiting-shelf-vintage-facing.trycloudflare.com"
     }
   ]
 }
