@@ -1,7 +1,7 @@
 {
-  "base": "https://charger-newest-ours-punch.trycloudflare.com",
+  "base": "https://walter-situation-lil-soon.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T04:12:05Z",
+  "updated": "2026-12-05T04:12:50Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://charger-newest-ours-punch.trycloudflare.com"
+      "base": "https://walter-situation-lil-soon.trycloudflare.com"
     }
   ]
 }
