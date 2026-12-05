@@ -1,7 +1,7 @@
 {
-  "base": "https://battle-dealt-lucy-doc.trycloudflare.com",
+  "base": "https://subscriber-enormous-bloom-sussex.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T16:18:30Z",
+  "updated": "2026-12-05T16:29:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://battle-dealt-lucy-doc.trycloudflare.com"
+      "base": "https://subscriber-enormous-bloom-sussex.trycloudflare.com"
     }
   ]
 }
