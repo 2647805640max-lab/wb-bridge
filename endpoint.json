@@ -1,7 +1,7 @@
 {
-  "base": "https://mercy-doom-lucas-organisation.trycloudflare.com",
+  "base": "https://portrait-lake-slip-llp.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T19:46:06Z",
+  "updated": "2026-12-05T19:46:56Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://mercy-doom-lucas-organisation.trycloudflare.com"
+      "base": "https://portrait-lake-slip-llp.trycloudflare.com"
     }
   ]
 }
