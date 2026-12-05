@@ -1,7 +1,7 @@
 {
-  "base": "https://terminology-biz-morning-computed.trycloudflare.com",
+  "base": "https://thoughts-meyer-rows-boating.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T07:41:13Z",
+  "updated": "2026-12-05T07:42:07Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://terminology-biz-morning-computed.trycloudflare.com"
+      "base": "https://thoughts-meyer-rows-boating.trycloudflare.com"
     }
   ]
 }
