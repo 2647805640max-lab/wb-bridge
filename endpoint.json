@@ -1,7 +1,7 @@
 {
-  "base": "https://about-lovely-pound-considers.trycloudflare.com",
+  "base": "https://man-palestinian-treo-midlands.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T19:47:36Z",
+  "updated": "2026-12-05T19:48:24Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://about-lovely-pound-considers.trycloudflare.com"
+      "base": "https://man-palestinian-treo-midlands.trycloudflare.com"
     }
   ]
 }
