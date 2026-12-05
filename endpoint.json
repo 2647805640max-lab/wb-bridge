@@ -1,7 +1,7 @@
 {
-  "base": "https://velvet-competitions-agencies-elizabeth.trycloudflare.com",
+  "base": "https://contributions-surface-clinic-joyce.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T10:37:57Z",
+  "updated": "2026-12-05T10:38:49Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://velvet-competitions-agencies-elizabeth.trycloudflare.com"
+      "base": "https://contributions-surface-clinic-joyce.trycloudflare.com"
     }
   ]
 }
