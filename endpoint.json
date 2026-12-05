@@ -1,7 +1,7 @@
 {
-  "base": "https://retreat-insulation-controversy-cab.trycloudflare.com",
+  "base": "https://committees-mistakes-conducted-count.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T01:32:24Z",
+  "updated": "2026-12-05T01:33:06Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://retreat-insulation-controversy-cab.trycloudflare.com"
+      "base": "https://committees-mistakes-conducted-count.trycloudflare.com"
     }
   ]
 }
