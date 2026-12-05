@@ -1,7 +1,7 @@
 {
-  "base": "https://oldest-guitars-listen-excellent.trycloudflare.com",
+  "base": "https://performed-powerpoint-branches-towns.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T01:27:52Z",
+  "updated": "2026-12-05T01:28:44Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://oldest-guitars-listen-excellent.trycloudflare.com"
+      "base": "https://performed-powerpoint-branches-towns.trycloudflare.com"
     }
   ]
 }
