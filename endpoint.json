@@ -1,7 +1,7 @@
 {
-  "base": "https://deserve-janet-result-ranked.trycloudflare.com",
+  "base": "https://rejected-frost-coordinator-muscle.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T05:03:32Z",
+  "updated": "2026-12-05T05:04:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://deserve-janet-result-ranked.trycloudflare.com"
+      "base": "https://rejected-frost-coordinator-muscle.trycloudflare.com"
     }
   ]
 }
