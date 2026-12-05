@@ -1,7 +1,7 @@
 {
-  "base": "https://minolta-homeland-wonder-columbus.trycloudflare.com",
+  "base": "https://aging-gray-ronald-also.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T05:32:50Z",
+  "updated": "2026-12-05T05:55:19Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://minolta-homeland-wonder-columbus.trycloudflare.com"
+      "base": "https://aging-gray-ronald-also.trycloudflare.com"
     }
   ]
 }
