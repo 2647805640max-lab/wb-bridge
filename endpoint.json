@@ -1,7 +1,7 @@
 {
-  "base": "https://yield-tribune-aspects-asylum.trycloudflare.com",
+  "base": "https://regime-soldiers-festival-sunday.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T07:39:40Z",
+  "updated": "2026-12-05T07:40:34Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://yield-tribune-aspects-asylum.trycloudflare.com"
+      "base": "https://regime-soldiers-festival-sunday.trycloudflare.com"
     }
   ]
 }
