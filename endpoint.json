@@ -1,7 +1,7 @@
 {
-  "base": "https://implement-attention-triangle-sharp.trycloudflare.com",
+  "base": "https://chart-syntax-impaired-gaps.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T19:53:28Z",
+  "updated": "2026-12-05T19:54:07Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://implement-attention-triangle-sharp.trycloudflare.com"
+      "base": "https://chart-syntax-impaired-gaps.trycloudflare.com"
     }
   ]
 }
