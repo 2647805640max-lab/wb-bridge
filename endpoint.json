@@ -1,7 +1,7 @@
 {
-  "base": "https://europe-mines-compounds-participated.trycloudflare.com",
+  "base": "https://spell-sofa-son-ages.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T20:03:13Z",
+  "updated": "2026-12-05T20:03:52Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://europe-mines-compounds-participated.trycloudflare.com"
+      "base": "https://spell-sofa-son-ages.trycloudflare.com"
     }
   ]
 }
