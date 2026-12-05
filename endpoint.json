@@ -1,7 +1,7 @@
 {
-  "base": "https://opinion-flashing-posters-tobago.trycloudflare.com",
+  "base": "https://adjacent-psychology-bobby-miracle.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T21:30:11Z",
+  "updated": "2026-12-05T21:30:59Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://opinion-flashing-posters-tobago.trycloudflare.com"
+      "base": "https://adjacent-psychology-bobby-miracle.trycloudflare.com"
     }
   ]
 }
