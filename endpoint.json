@@ -1,7 +1,7 @@
 {
-  "base": "https://principles-correctly-postal-superb.trycloudflare.com",
+  "base": "https://logos-phil-bikes-ranked.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T06:19:37Z",
+  "updated": "2026-12-05T06:23:37Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://principles-correctly-postal-superb.trycloudflare.com"
+      "base": "https://logos-phil-bikes-ranked.trycloudflare.com"
     }
   ]
 }
