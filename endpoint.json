@@ -1,7 +1,7 @@
 {
-  "base": "https://coral-entirely-begin-set.trycloudflare.com",
+  "base": "https://quizzes-directly-near-bouquet.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T06:03:32Z",
+  "updated": "2026-12-05T06:17:52Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://coral-entirely-begin-set.trycloudflare.com"
+      "base": "https://quizzes-directly-near-bouquet.trycloudflare.com"
     }
   ]
 }
