@@ -1,7 +1,7 @@
 {
-  "base": "https://grew-period-contains-ebony.trycloudflare.com",
+  "base": "https://responding-investigations-kills-chains.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T09:13:56Z",
+  "updated": "2026-12-05T09:35:36Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://grew-period-contains-ebony.trycloudflare.com"
+      "base": "https://responding-investigations-kills-chains.trycloudflare.com"
     }
   ]
 }
