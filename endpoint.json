@@ -1,7 +1,7 @@
 {
-  "base": "https://mpegs-damages-vat-raw.trycloudflare.com",
+  "base": "https://finally-perry-cheers-paradise.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T21:32:33Z",
+  "updated": "2026-12-05T22:41:17Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://mpegs-damages-vat-raw.trycloudflare.com"
+      "base": "https://finally-perry-cheers-paradise.trycloudflare.com"
     }
   ]
 }
