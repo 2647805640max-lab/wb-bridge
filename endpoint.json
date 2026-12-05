@@ -1,7 +1,7 @@
 {
-  "base": "https://achieved-sandwich-necessarily-drops.trycloudflare.com",
+  "base": "https://liabilities-psychological-delays-thy.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T21:27:27Z",
+  "updated": "2026-12-05T21:28:05Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://achieved-sandwich-necessarily-drops.trycloudflare.com"
+      "base": "https://liabilities-psychological-delays-thy.trycloudflare.com"
     }
   ]
 }
