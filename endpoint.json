@@ -1,7 +1,7 @@
 {
-  "base": "https://fun-habits-supply-psychiatry.trycloudflare.com",
+  "base": "https://safe-formatting-median-olympus.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T08:40:29Z",
+  "updated": "2026-12-05T08:42:46Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://fun-habits-supply-psychiatry.trycloudflare.com"
+      "base": "https://safe-formatting-median-olympus.trycloudflare.com"
     }
   ]
 }
