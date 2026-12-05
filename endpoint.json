@@ -1,7 +1,7 @@
 {
-  "base": "https://mechanism-reducing-apache-atom.trycloudflare.com",
+  "base": "https://edge-lay-buzz-subaru.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T01:25:41Z",
+  "updated": "2026-12-05T01:26:35Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://mechanism-reducing-apache-atom.trycloudflare.com"
+      "base": "https://edge-lay-buzz-subaru.trycloudflare.com"
     }
   ]
 }
