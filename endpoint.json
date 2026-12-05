@@ -1,7 +1,7 @@
 {
-  "base": "https://rid-regularly-surfaces-scholar.trycloudflare.com",
+  "base": "https://retreat-insulation-controversy-cab.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T01:31:36Z",
+  "updated": "2026-12-05T01:32:24Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://rid-regularly-surfaces-scholar.trycloudflare.com"
+      "base": "https://retreat-insulation-controversy-cab.trycloudflare.com"
     }
   ]
 }
