@@ -1,7 +1,7 @@
 {
-  "base": "https://contributions-surface-clinic-joyce.trycloudflare.com",
+  "base": "https://poultry-spelling-nine-dice.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T10:38:49Z",
+  "updated": "2026-12-05T10:43:00Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://contributions-surface-clinic-joyce.trycloudflare.com"
+      "base": "https://poultry-spelling-nine-dice.trycloudflare.com"
     }
   ]
 }
