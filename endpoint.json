@@ -1,7 +1,7 @@
 {
-  "base": "https://developer-barriers-hero-gathered.trycloudflare.com",
+  "base": "https://implement-attention-triangle-sharp.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T19:52:40Z",
+  "updated": "2026-12-05T19:53:28Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://developer-barriers-hero-gathered.trycloudflare.com"
+      "base": "https://implement-attention-triangle-sharp.trycloudflare.com"
     }
   ]
 }
