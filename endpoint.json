@@ -1,7 +1,7 @@
 {
-  "base": "https://barbara-lotus-reconstruction-harper.trycloudflare.com",
+  "base": "https://badge-festival-moss-theft.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:59:57Z",
+  "updated": "2026-12-05T23:02:55Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://barbara-lotus-reconstruction-harper.trycloudflare.com"
+      "base": "https://badge-festival-moss-theft.trycloudflare.com"
     }
   ]
 }
