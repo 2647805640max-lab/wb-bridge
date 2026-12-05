@@ -1,7 +1,7 @@
 {
-  "base": "https://recruiting-shelf-vintage-facing.trycloudflare.com",
+  "base": "https://lawsuit-listings-currently-mel.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T21:24:24Z",
+  "updated": "2026-12-05T21:25:03Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://recruiting-shelf-vintage-facing.trycloudflare.com"
+      "base": "https://lawsuit-listings-currently-mel.trycloudflare.com"
     }
   ]
 }
