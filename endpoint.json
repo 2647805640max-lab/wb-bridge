@@ -1,7 +1,7 @@
 {
-  "base": "https://varies-activities-contribution-slideshow.trycloudflare.com",
+  "base": "https://recognized-seriously-giving-shopzilla.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T20:08:39Z",
+  "updated": "2026-12-05T21:17:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://varies-activities-contribution-slideshow.trycloudflare.com"
+      "base": "https://recognized-seriously-giving-shopzilla.trycloudflare.com"
     }
   ]
 }
