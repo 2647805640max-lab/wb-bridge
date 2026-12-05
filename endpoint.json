@@ -1,7 +1,7 @@
 {
-  "base": "https://outline-britannica-products-teenage.trycloudflare.com",
+  "base": "https://apartments-joins-trading-indie.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T20:06:00Z",
+  "updated": "2026-12-05T20:07:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://outline-britannica-products-teenage.trycloudflare.com"
+      "base": "https://apartments-joins-trading-indie.trycloudflare.com"
     }
   ]
 }
