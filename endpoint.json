@@ -1,7 +1,7 @@
 {
-  "base": "https://finally-perry-cheers-paradise.trycloudflare.com",
+  "base": "https://junior-fairly-connections-enterprises.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:41:17Z",
+  "updated": "2026-12-05T22:42:02Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://finally-perry-cheers-paradise.trycloudflare.com"
+      "base": "https://junior-fairly-connections-enterprises.trycloudflare.com"
     }
   ]
 }
