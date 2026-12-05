@@ -1,7 +1,7 @@
 {
-  "base": "https://chart-syntax-impaired-gaps.trycloudflare.com",
+  "base": "https://reward-techrepublic-hat-angel.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T19:54:07Z",
+  "updated": "2026-12-05T19:54:47Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://chart-syntax-impaired-gaps.trycloudflare.com"
+      "base": "https://reward-techrepublic-hat-angel.trycloudflare.com"
     }
   ]
 }
