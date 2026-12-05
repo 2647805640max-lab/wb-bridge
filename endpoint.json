@@ -1,7 +1,7 @@
 {
-  "base": "https://monsters-moon-mart-arena.trycloudflare.com",
+  "base": "https://battle-dealt-lucy-doc.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T16:17:38Z",
+  "updated": "2026-12-05T16:18:30Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://monsters-moon-mart-arena.trycloudflare.com"
+      "base": "https://battle-dealt-lucy-doc.trycloudflare.com"
     }
   ]
 }
