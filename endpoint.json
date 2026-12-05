@@ -1,7 +1,7 @@
 {
-  "base": "https://reprints-rid-bookmark-namespace.trycloudflare.com",
+  "base": "https://rev-vehicle-viii-properties.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:54:53Z",
+  "updated": "2026-12-05T22:55:32Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://reprints-rid-bookmark-namespace.trycloudflare.com"
+      "base": "https://rev-vehicle-viii-properties.trycloudflare.com"
     }
   ]
 }
