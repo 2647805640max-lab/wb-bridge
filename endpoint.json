@@ -1,7 +1,7 @@
 {
-  "base": "https://pond-screenshot-reaches-chain.trycloudflare.com",
+  "base": "https://sara-amazing-asian-suitable.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T16:45:25Z",
+  "updated": "2026-12-05T16:49:25Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://pond-screenshot-reaches-chain.trycloudflare.com"
+      "base": "https://sara-amazing-asian-suitable.trycloudflare.com"
     }
   ]
 }
