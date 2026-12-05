@@ -1,7 +1,7 @@
 {
-  "base": "https://aid-theories-attach-utils.trycloudflare.com",
+  "base": "https://maintain-margaret-sculpture-dense.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T19:44:46Z",
+  "updated": "2026-12-05T19:45:26Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://aid-theories-attach-utils.trycloudflare.com"
+      "base": "https://maintain-margaret-sculpture-dense.trycloudflare.com"
     }
   ]
 }
