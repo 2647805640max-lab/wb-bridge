@@ -1,7 +1,7 @@
 {
-  "base": "https://survey-consumption-emacs-begins.trycloudflare.com",
+  "base": "https://mechanism-reducing-apache-atom.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T01:25:02Z",
+  "updated": "2026-12-05T01:25:41Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://survey-consumption-emacs-begins.trycloudflare.com"
+      "base": "https://mechanism-reducing-apache-atom.trycloudflare.com"
     }
   ]
 }
