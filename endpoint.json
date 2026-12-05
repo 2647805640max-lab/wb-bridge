@@ -1,7 +1,7 @@
 {
-  "base": "https://nicole-cowboy-tiffany-universities.trycloudflare.com",
+  "base": "https://reforms-birth-lots-positive.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:44:38Z",
+  "updated": "2026-12-05T22:46:24Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://nicole-cowboy-tiffany-universities.trycloudflare.com"
+      "base": "https://reforms-birth-lots-positive.trycloudflare.com"
     }
   ]
 }
