@@ -1,7 +1,7 @@
 {
-  "base": "https://chart-substantially-signing-hub.trycloudflare.com",
+  "base": "https://deserve-janet-result-ranked.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T05:02:52Z",
+  "updated": "2026-12-05T05:03:32Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://chart-substantially-signing-hub.trycloudflare.com"
+      "base": "https://deserve-janet-result-ranked.trycloudflare.com"
     }
   ]
 }
