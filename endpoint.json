@@ -1,7 +1,7 @@
 {
-  "base": "https://professionals-herald-unsubscribe-researcher.trycloudflare.com",
+  "base": "https://drives-belongs-observe-arbitrary.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T19:59:05Z",
+  "updated": "2026-12-05T20:00:51Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://professionals-herald-unsubscribe-researcher.trycloudflare.com"
+      "base": "https://drives-belongs-observe-arbitrary.trycloudflare.com"
     }
   ]
 }
