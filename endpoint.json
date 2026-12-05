@@ -1,7 +1,7 @@
 {
-  "base": "https://vary-promotional-fix-filled.trycloudflare.com",
+  "base": "https://actors-remaining-minister-retained.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T18:06:35Z",
+  "updated": "2026-12-05T18:07:15Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://vary-promotional-fix-filled.trycloudflare.com"
+      "base": "https://actors-remaining-minister-retained.trycloudflare.com"
     }
   ]
 }
