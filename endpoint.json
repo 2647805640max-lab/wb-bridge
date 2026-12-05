@@ -1,7 +1,7 @@
 {
-  "base": "https://habits-qualities-mercury-diego.trycloudflare.com",
+  "base": "https://gmc-pharmacology-excel-durham.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T06:28:49Z",
+  "updated": "2026-12-05T06:29:29Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://habits-qualities-mercury-diego.trycloudflare.com"
+      "base": "https://gmc-pharmacology-excel-durham.trycloudflare.com"
     }
   ]
 }
