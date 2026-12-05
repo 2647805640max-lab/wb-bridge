@@ -1,7 +1,7 @@
 {
-  "base": "https://hang-workforce-thorough-institute.trycloudflare.com",
+  "base": "https://endorsement-marks-vacation-pieces.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T10:04:10Z",
+  "updated": "2026-12-05T10:04:50Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://hang-workforce-thorough-institute.trycloudflare.com"
+      "base": "https://endorsement-marks-vacation-pieces.trycloudflare.com"
     }
   ]
 }
