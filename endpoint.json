@@ -1,7 +1,7 @@
 {
-  "base": "https://considerations-coupled-bathroom-opinions.trycloudflare.com",
+  "base": "https://yield-tribune-aspects-asylum.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T07:38:55Z",
+  "updated": "2026-12-05T07:39:40Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://considerations-coupled-bathroom-opinions.trycloudflare.com"
+      "base": "https://yield-tribune-aspects-asylum.trycloudflare.com"
     }
   ]
 }
