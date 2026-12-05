@@ -1,7 +1,7 @@
 {
-  "base": "https://subscriber-enormous-bloom-sussex.trycloudflare.com",
+  "base": "https://idaho-democratic-experts-rebel.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T16:29:11Z",
+  "updated": "2026-12-05T16:33:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://subscriber-enormous-bloom-sussex.trycloudflare.com"
+      "base": "https://idaho-democratic-experts-rebel.trycloudflare.com"
     }
   ]
 }
