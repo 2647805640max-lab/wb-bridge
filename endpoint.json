@@ -1,7 +1,7 @@
 {
-  "base": "https://rover-dodge-neo-strikes.trycloudflare.com",
+  "base": "https://charger-newest-ours-punch.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T04:11:27Z",
+  "updated": "2026-12-05T04:12:05Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://rover-dodge-neo-strikes.trycloudflare.com"
+      "base": "https://charger-newest-ours-punch.trycloudflare.com"
     }
   ]
 }
