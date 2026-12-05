@@ -1,7 +1,7 @@
 {
-  "base": "https://machine-relation-jeff-albuquerque.trycloudflare.com",
+  "base": "https://parking-candles-disciplinary-description.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:48:43Z",
+  "updated": "2026-12-05T22:49:23Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://machine-relation-jeff-albuquerque.trycloudflare.com"
+      "base": "https://parking-candles-disciplinary-description.trycloudflare.com"
     }
   ]
 }
