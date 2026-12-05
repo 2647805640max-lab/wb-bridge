@@ -1,7 +1,7 @@
 {
-  "base": "https://beam-und-ferry-jeans.trycloudflare.com",
+  "base": "https://est-shaped-continuous-event.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T10:16:39Z",
+  "updated": "2026-12-05T10:26:59Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://beam-und-ferry-jeans.trycloudflare.com"
+      "base": "https://est-shaped-continuous-event.trycloudflare.com"
     }
   ]
 }
