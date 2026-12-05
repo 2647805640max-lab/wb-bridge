@@ -1,7 +1,7 @@
 {
-  "base": "https://teaches-charger-wed-depending.trycloudflare.com",
+  "base": "https://islamic-attitudes-membrane-stanford.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T04:13:32Z",
+  "updated": "2026-12-05T04:14:10Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://teaches-charger-wed-depending.trycloudflare.com"
+      "base": "https://islamic-attitudes-membrane-stanford.trycloudflare.com"
     }
   ]
 }
