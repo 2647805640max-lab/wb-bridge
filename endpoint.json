@@ -1,7 +1,7 @@
 {
-  "base": "https://robin-kelkoo-suggesting-furnishings.trycloudflare.com",
+  "base": "https://almost-jury-treasures-sit.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T03:10:13Z",
+  "updated": "2026-12-05T03:10:51Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://robin-kelkoo-suggesting-furnishings.trycloudflare.com"
+      "base": "https://almost-jury-treasures-sit.trycloudflare.com"
     }
   ]
 }
