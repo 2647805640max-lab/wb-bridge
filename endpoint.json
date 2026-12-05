@@ -1,7 +1,7 @@
 {
-  "base": "https://produced-maple-locks-ceo.trycloudflare.com",
+  "base": "https://ann-elderly-mere-cleaning.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T01:39:52Z",
+  "updated": "2026-12-05T01:40:33Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://produced-maple-locks-ceo.trycloudflare.com"
+      "base": "https://ann-elderly-mere-cleaning.trycloudflare.com"
     }
   ]
 }
