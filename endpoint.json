@@ -1,7 +1,7 @@
 {
-  "base": "https://yes-convertible-supported-becomes.trycloudflare.com",
+  "base": "https://documented-sake-exit-action.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T18:03:41Z",
+  "updated": "2026-12-05T18:04:23Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://yes-convertible-supported-becomes.trycloudflare.com"
+      "base": "https://documented-sake-exit-action.trycloudflare.com"
     }
   ]
 }
