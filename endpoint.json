@@ -1,7 +1,7 @@
 {
-  "base": "https://conditional-tubes-premises-factory.trycloudflare.com",
+  "base": "https://meat-considering-satellite-baseball.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T03:36:41Z",
+  "updated": "2026-12-05T03:37:20Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://conditional-tubes-premises-factory.trycloudflare.com"
+      "base": "https://meat-considering-satellite-baseball.trycloudflare.com"
     }
   ]
 }
