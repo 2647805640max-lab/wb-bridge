@@ -1,7 +1,7 @@
 {
-  "base": "https://indexed-begun-text-fuji.trycloudflare.com",
+  "base": "https://eagle-fortune-demonstrate-pointing.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T21:19:19Z",
+  "updated": "2026-12-05T21:20:17Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://indexed-begun-text-fuji.trycloudflare.com"
+      "base": "https://eagle-fortune-demonstrate-pointing.trycloudflare.com"
     }
   ]
 }
