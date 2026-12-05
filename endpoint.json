@@ -1,7 +1,7 @@
 {
-  "base": "https://expertise-maintaining-assessed-paintball.trycloudflare.com",
+  "base": "https://sun-disposal-regulatory-river.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T20:04:41Z",
+  "updated": "2026-12-05T20:05:20Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://expertise-maintaining-assessed-paintball.trycloudflare.com"
+      "base": "https://sun-disposal-regulatory-river.trycloudflare.com"
     }
   ]
 }
