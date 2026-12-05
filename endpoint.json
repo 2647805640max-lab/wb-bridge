@@ -1,7 +1,7 @@
 {
-  "base": "https://electronic-formation-terry-uri.trycloudflare.com",
+  "base": "https://blonde-high-dsl-terrorism.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T12:19:26Z",
+  "updated": "2026-12-05T12:20:09Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://electronic-formation-terry-uri.trycloudflare.com"
+      "base": "https://blonde-high-dsl-terrorism.trycloudflare.com"
     }
   ]
 }
