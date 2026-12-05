@@ -1,7 +1,7 @@
 {
-  "base": "https://wealth-activists-old-resolved.trycloudflare.com",
+  "base": "https://transform-cakes-bodies-truck.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T17:58:24Z",
+  "updated": "2026-12-05T17:59:02Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://wealth-activists-old-resolved.trycloudflare.com"
+      "base": "https://transform-cakes-bodies-truck.trycloudflare.com"
     }
   ]
 }
