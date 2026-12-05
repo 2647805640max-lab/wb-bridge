@@ -1,7 +1,7 @@
 {
-  "base": "https://consider-titans-aaa-commissions.trycloudflare.com",
+  "base": "https://concerned-partially-builder-wave.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T03:38:39Z",
+  "updated": "2026-12-05T04:00:19Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://consider-titans-aaa-commissions.trycloudflare.com"
+      "base": "https://concerned-partially-builder-wave.trycloudflare.com"
     }
   ]
 }
