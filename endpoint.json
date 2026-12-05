@@ -1,7 +1,7 @@
 {
-  "base": "https://extract-firmware-grants-spoken.trycloudflare.com",
+  "base": "https://earrings-ministries-alliance-retailers.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T16:12:11Z",
+  "updated": "2026-12-05T16:16:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://extract-firmware-grants-spoken.trycloudflare.com"
+      "base": "https://earrings-ministries-alliance-retailers.trycloudflare.com"
     }
   ]
 }
