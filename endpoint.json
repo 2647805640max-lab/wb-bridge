@@ -1,7 +1,7 @@
 {
-  "base": "https://jesse-probability-ftp-experiments.trycloudflare.com",
+  "base": "https://choir-classification-integral-pittsburgh.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:50:49Z",
+  "updated": "2026-12-05T22:51:29Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://jesse-probability-ftp-experiments.trycloudflare.com"
+      "base": "https://choir-classification-integral-pittsburgh.trycloudflare.com"
     }
   ]
 }
