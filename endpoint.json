@@ -1,7 +1,7 @@
 {
-  "base": "https://angle-coverage-scenarios-multi.trycloudflare.com",
+  "base": "https://hang-workforce-thorough-institute.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T09:53:41Z",
+  "updated": "2026-12-05T10:04:10Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://angle-coverage-scenarios-multi.trycloudflare.com"
+      "base": "https://hang-workforce-thorough-institute.trycloudflare.com"
     }
   ]
 }
