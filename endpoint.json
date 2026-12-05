@@ -1,7 +1,7 @@
 {
-  "base": "https://newsletter-knock-diff-collar.trycloudflare.com",
+  "base": "https://electro-stream-aging-concept.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T18:08:44Z",
+  "updated": "2026-12-05T18:09:32Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://newsletter-knock-diff-collar.trycloudflare.com"
+      "base": "https://electro-stream-aging-concept.trycloudflare.com"
     }
   ]
 }
