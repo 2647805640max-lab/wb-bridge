@@ -1,7 +1,7 @@
 {
-  "base": "https://subscribers-rent-treating-sympathy.trycloudflare.com",
+  "base": "https://runtime-anne-understood-guides.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T10:50:36Z",
+  "updated": "2026-12-05T12:08:58Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://subscribers-rent-treating-sympathy.trycloudflare.com"
+      "base": "https://runtime-anne-understood-guides.trycloudflare.com"
     }
   ]
 }
