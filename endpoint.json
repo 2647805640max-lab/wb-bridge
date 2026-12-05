@@ -1,7 +1,7 @@
 {
-  "base": "https://documented-sake-exit-action.trycloudflare.com",
+  "base": "https://dice-portion-tumor-bringing.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T18:04:23Z",
+  "updated": "2026-12-05T18:05:06Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://documented-sake-exit-action.trycloudflare.com"
+      "base": "https://dice-portion-tumor-bringing.trycloudflare.com"
     }
   ]
 }
