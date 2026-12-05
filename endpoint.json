@@ -1,7 +1,7 @@
 {
-  "base": "https://borders-update-burlington-time.trycloudflare.com",
+  "base": "https://metal-businesses-constitutional-gas.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T16:43:37Z",
+  "updated": "2026-12-05T16:44:26Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://borders-update-burlington-time.trycloudflare.com"
+      "base": "https://metal-businesses-constitutional-gas.trycloudflare.com"
     }
   ]
 }
