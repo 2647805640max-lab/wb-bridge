@@ -1,7 +1,7 @@
 {
-  "base": "https://invite-indicators-rides-inn.trycloudflare.com",
+  "base": "https://buffalo-computational-children-available.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:56:58Z",
+  "updated": "2026-12-05T22:57:37Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://invite-indicators-rides-inn.trycloudflare.com"
+      "base": "https://buffalo-computational-children-available.trycloudflare.com"
     }
   ]
 }
