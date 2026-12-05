@@ -1,7 +1,7 @@
 {
-  "base": "https://contractor-robinson-lightweight-crafts.trycloudflare.com",
+  "base": "https://privacy-preferences-funny-varying.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T20:01:31Z",
+  "updated": "2026-12-05T20:02:30Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://contractor-robinson-lightweight-crafts.trycloudflare.com"
+      "base": "https://privacy-preferences-funny-varying.trycloudflare.com"
     }
   ]
 }
