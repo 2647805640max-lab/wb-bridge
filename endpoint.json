@@ -1,7 +1,7 @@
 {
-  "base": "https://striking-behind-sharp-surely.trycloudflare.com",
+  "base": "https://neither-logical-wax-hiking.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T17:59:46Z",
+  "updated": "2026-12-05T18:00:28Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://striking-behind-sharp-surely.trycloudflare.com"
+      "base": "https://neither-logical-wax-hiking.trycloudflare.com"
     }
   ]
 }
