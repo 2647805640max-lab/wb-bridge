@@ -1,7 +1,7 @@
 {
-  "base": "https://cloud-scsi-programmes-mysql.trycloudflare.com",
+  "base": "https://representative-appeals-ports-followed.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T05:09:16Z",
+  "updated": "2026-12-05T05:32:02Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://cloud-scsi-programmes-mysql.trycloudflare.com"
+      "base": "https://representative-appeals-ports-followed.trycloudflare.com"
     }
   ]
 }
