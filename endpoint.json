@@ -1,7 +1,7 @@
 {
-  "base": "https://coupled-opera-painted-persian.trycloudflare.com",
+  "base": "https://velvet-competitions-agencies-elizabeth.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T10:27:37Z",
+  "updated": "2026-12-05T10:37:57Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://coupled-opera-painted-persian.trycloudflare.com"
+      "base": "https://velvet-competitions-agencies-elizabeth.trycloudflare.com"
     }
   ]
 }
