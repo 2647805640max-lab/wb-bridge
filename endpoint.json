@@ -1,7 +1,7 @@
 {
-  "base": "https://mats-directories-necessary-instrumental.trycloudflare.com",
+  "base": "https://semester-slowly-holders-vessels.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T18:15:58Z",
+  "updated": "2026-12-05T18:37:42Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://mats-directories-necessary-instrumental.trycloudflare.com"
+      "base": "https://semester-slowly-holders-vessels.trycloudflare.com"
     }
   ]
 }
