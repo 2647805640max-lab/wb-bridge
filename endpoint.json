@@ -1,7 +1,7 @@
 {
-  "base": "https://township-equivalent-tourist-girls.trycloudflare.com",
+  "base": "https://launch-beach-showing-king.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T01:34:33Z",
+  "updated": "2026-12-05T01:35:13Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://township-equivalent-tourist-girls.trycloudflare.com"
+      "base": "https://launch-beach-showing-king.trycloudflare.com"
     }
   ]
 }
