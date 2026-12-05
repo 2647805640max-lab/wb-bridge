@@ -1,7 +1,7 @@
 {
-  "base": "https://rejected-frost-coordinator-muscle.trycloudflare.com",
+  "base": "https://required-enable-lightning-news.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T05:04:11Z",
+  "updated": "2026-12-05T05:08:25Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://rejected-frost-coordinator-muscle.trycloudflare.com"
+      "base": "https://required-enable-lightning-news.trycloudflare.com"
     }
   ]
 }
