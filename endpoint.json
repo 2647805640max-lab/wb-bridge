@@ -1,7 +1,7 @@
 {
-  "base": "https://burn-leaving-syndrome-winds.trycloudflare.com",
+  "base": "https://dan-connecticut-drove-remembered.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T12:21:07Z",
+  "updated": "2026-12-05T12:21:49Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://burn-leaving-syndrome-winds.trycloudflare.com"
+      "base": "https://dan-connecticut-drove-remembered.trycloudflare.com"
     }
   ]
 }
