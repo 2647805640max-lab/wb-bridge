@@ -1,7 +1,7 @@
 {
-  "base": "https://classified-described-cas-cache.trycloudflare.com",
+  "base": "https://rid-regularly-surfaces-scholar.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T01:30:56Z",
+  "updated": "2026-12-05T01:31:36Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://classified-described-cas-cache.trycloudflare.com"
+      "base": "https://rid-regularly-surfaces-scholar.trycloudflare.com"
     }
   ]
 }
