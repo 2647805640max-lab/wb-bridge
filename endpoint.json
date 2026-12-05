@@ -1,7 +1,7 @@
 {
-  "base": "https://except-christine-witnesses-drops.trycloudflare.com",
+  "base": "https://developer-barriers-hero-gathered.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T19:51:39Z",
+  "updated": "2026-12-05T19:52:40Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://except-christine-witnesses-drops.trycloudflare.com"
+      "base": "https://developer-barriers-hero-gathered.trycloudflare.com"
     }
   ]
 }
