@@ -1,7 +1,7 @@
 {
-  "base": "https://passengers-savings-offices-breach.trycloudflare.com",
+  "base": "https://lunch-emerging-defining-natural.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T12:47:43Z",
+  "updated": "2026-12-05T12:51:42Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://passengers-savings-offices-breach.trycloudflare.com"
+      "base": "https://lunch-emerging-defining-natural.trycloudflare.com"
     }
   ]
 }
