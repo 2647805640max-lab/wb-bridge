@@ -1,7 +1,7 @@
 {
-  "base": "https://cloud-minute-candle-undergraduate.trycloudflare.com",
+  "base": "https://acoustic-burn-all-singing.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T00:01:14Z",
+  "updated": "2026-12-05T00:01:55Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://cloud-minute-candle-undergraduate.trycloudflare.com"
+      "base": "https://acoustic-burn-all-singing.trycloudflare.com"
     }
   ]
 }
