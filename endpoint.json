@@ -1,7 +1,7 @@
 {
-  "base": "https://semester-slowly-holders-vessels.trycloudflare.com",
+  "base": "https://aid-theories-attach-utils.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T18:37:42Z",
+  "updated": "2026-12-05T19:44:46Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://semester-slowly-holders-vessels.trycloudflare.com"
+      "base": "https://aid-theories-attach-utils.trycloudflare.com"
     }
   ]
 }
