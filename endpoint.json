@@ -1,7 +1,7 @@
 {
-  "base": "https://selection-pci-gazette-struggle.trycloudflare.com",
+  "base": "https://habits-qualities-mercury-diego.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T06:27:38Z",
+  "updated": "2026-12-05T06:28:49Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://selection-pci-gazette-struggle.trycloudflare.com"
+      "base": "https://habits-qualities-mercury-diego.trycloudflare.com"
     }
   ]
 }
