@@ -1,7 +1,7 @@
 {
-  "base": "https://aging-gray-ronald-also.trycloudflare.com",
+  "base": "https://fortune-soldier-devices-noticed.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T05:55:19Z",
+  "updated": "2026-12-05T05:56:02Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://aging-gray-ronald-also.trycloudflare.com"
+      "base": "https://fortune-soldier-devices-noticed.trycloudflare.com"
     }
   ]
 }
