@@ -1,7 +1,7 @@
 {
-  "base": "https://edge-lay-buzz-subaru.trycloudflare.com",
+  "base": "https://bristol-diet-installing-shipments.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T01:26:35Z",
+  "updated": "2026-12-05T01:27:14Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://edge-lay-buzz-subaru.trycloudflare.com"
+      "base": "https://bristol-diet-installing-shipments.trycloudflare.com"
     }
   ]
 }
