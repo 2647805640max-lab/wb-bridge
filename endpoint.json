@@ -1,7 +1,7 @@
 {
-  "base": "https://blonde-high-dsl-terrorism.trycloudflare.com",
+  "base": "https://burn-leaving-syndrome-winds.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T12:20:09Z",
+  "updated": "2026-12-05T12:21:07Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://blonde-high-dsl-terrorism.trycloudflare.com"
+      "base": "https://burn-leaving-syndrome-winds.trycloudflare.com"
     }
   ]
 }
