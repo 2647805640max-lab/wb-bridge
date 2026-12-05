@@ -1,7 +1,7 @@
 {
-  "base": "https://processor-hydraulic-constant-sitting.trycloudflare.com",
+  "base": "https://benz-workforce-obviously-instructional.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T14:58:25Z",
+  "updated": "2026-12-05T15:20:10Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://processor-hydraulic-constant-sitting.trycloudflare.com"
+      "base": "https://benz-workforce-obviously-instructional.trycloudflare.com"
     }
   ]
 }
