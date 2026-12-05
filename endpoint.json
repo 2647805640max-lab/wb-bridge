@@ -1,7 +1,7 @@
 {
-  "base": "https://stainless-follow-consulting-alloy.trycloudflare.com",
+  "base": "https://employers-merchants-trucks-highly.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T00:04:41Z",
+  "updated": "2026-12-05T00:05:24Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://stainless-follow-consulting-alloy.trycloudflare.com"
+      "base": "https://employers-merchants-trucks-highly.trycloudflare.com"
     }
   ]
 }
