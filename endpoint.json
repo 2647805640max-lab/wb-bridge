@@ -1,7 +1,7 @@
 {
-  "base": "https://endorsement-marks-vacation-pieces.trycloudflare.com",
+  "base": "https://accordingly-ryan-cycles-appeared.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T10:04:50Z",
+  "updated": "2026-12-05T10:15:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://endorsement-marks-vacation-pieces.trycloudflare.com"
+      "base": "https://accordingly-ryan-cycles-appeared.trycloudflare.com"
     }
   ]
 }
