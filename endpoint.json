@@ -1,7 +1,7 @@
 {
-  "base": "https://liabilities-psychological-delays-thy.trycloudflare.com",
+  "base": "https://polar-pig-cole-perspectives.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T21:28:05Z",
+  "updated": "2026-12-05T21:28:45Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://liabilities-psychological-delays-thy.trycloudflare.com"
+      "base": "https://polar-pig-cole-perspectives.trycloudflare.com"
     }
   ]
 }
