@@ -1,7 +1,7 @@
 {
-  "base": "https://quizzes-directly-near-bouquet.trycloudflare.com",
+  "base": "https://principles-correctly-postal-superb.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T06:17:52Z",
+  "updated": "2026-12-05T06:19:37Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://quizzes-directly-near-bouquet.trycloudflare.com"
+      "base": "https://principles-correctly-postal-superb.trycloudflare.com"
     }
   ]
 }
