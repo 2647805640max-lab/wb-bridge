@@ -1,7 +1,7 @@
 {
-  "base": "https://armstrong-representation-depend-tribunal.trycloudflare.com",
+  "base": "https://regime-benefit-outdoor-gonna.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:52:15Z",
+  "updated": "2026-12-05T22:52:55Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://armstrong-representation-depend-tribunal.trycloudflare.com"
+      "base": "https://regime-benefit-outdoor-gonna.trycloudflare.com"
     }
   ]
 }
