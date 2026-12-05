@@ -1,7 +1,7 @@
 {
-  "base": "https://safe-formatting-median-olympus.trycloudflare.com",
+  "base": "https://drunk-blackberry-unit-findarticles.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T08:42:46Z",
+  "updated": "2026-12-05T08:53:14Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://safe-formatting-median-olympus.trycloudflare.com"
+      "base": "https://drunk-blackberry-unit-findarticles.trycloudflare.com"
     }
   ]
 }
