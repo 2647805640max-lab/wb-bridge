@@ -1,7 +1,7 @@
 {
-  "base": "https://est-shaped-continuous-event.trycloudflare.com",
+  "base": "https://coupled-opera-painted-persian.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T10:26:59Z",
+  "updated": "2026-12-05T10:27:37Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://est-shaped-continuous-event.trycloudflare.com"
+      "base": "https://coupled-opera-painted-persian.trycloudflare.com"
     }
   ]
 }
