@@ -1,7 +1,7 @@
 {
-  "base": "https://adjacent-psychology-bobby-miracle.trycloudflare.com",
+  "base": "https://stan-regime-carlos-along.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T21:30:59Z",
+  "updated": "2026-12-05T21:31:42Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://adjacent-psychology-bobby-miracle.trycloudflare.com"
+      "base": "https://stan-regime-carlos-along.trycloudflare.com"
     }
   ]
 }
