@@ -1,7 +1,7 @@
 {
-  "base": "https://briefs-mostly-obligation-arrangements.trycloudflare.com",
+  "base": "https://wealth-activists-old-resolved.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T17:57:36Z",
+  "updated": "2026-12-05T17:58:24Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://briefs-mostly-obligation-arrangements.trycloudflare.com"
+      "base": "https://wealth-activists-old-resolved.trycloudflare.com"
     }
   ]
 }
