@@ -1,7 +1,7 @@
 {
-  "base": "https://epinions-prime-gdp-currency.trycloudflare.com",
+  "base": "https://lawn-broadway-dimension-history.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T00:13:38Z",
+  "updated": "2026-12-05T00:15:20Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://epinions-prime-gdp-currency.trycloudflare.com"
+      "base": "https://lawn-broadway-dimension-history.trycloudflare.com"
     }
   ]
 }
