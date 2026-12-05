@@ -1,7 +1,7 @@
 {
-  "base": "https://junior-fairly-connections-enterprises.trycloudflare.com",
+  "base": "https://doctor-rivers-katrina-ocean.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T22:42:02Z",
+  "updated": "2026-12-05T22:42:41Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://junior-fairly-connections-enterprises.trycloudflare.com"
+      "base": "https://doctor-rivers-katrina-ocean.trycloudflare.com"
     }
   ]
 }
