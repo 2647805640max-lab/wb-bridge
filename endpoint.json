@@ -1,7 +1,7 @@
 {
-  "base": "https://runtime-anne-understood-guides.trycloudflare.com",
+  "base": "https://electronic-formation-terry-uri.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T12:08:58Z",
+  "updated": "2026-12-05T12:19:26Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://runtime-anne-understood-guides.trycloudflare.com"
+      "base": "https://electronic-formation-terry-uri.trycloudflare.com"
     }
   ]
 }
