@@ -1,7 +1,7 @@
 {
-  "base": "https://potentially-eds-ping-wishes.trycloudflare.com",
+  "base": "https://extract-firmware-grants-spoken.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T16:07:38Z",
+  "updated": "2026-12-05T16:12:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://potentially-eds-ping-wishes.trycloudflare.com"
+      "base": "https://extract-firmware-grants-spoken.trycloudflare.com"
     }
   ]
 }
