@@ -1,7 +1,7 @@
 {
-  "base": "https://mirror-reproduce-musical-sewing.trycloudflare.com",
+  "base": "https://confidentiality-hart-hitting-parenting.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:33:38Z",
+  "updated": "2026-12-06T23:34:43Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://mirror-reproduce-musical-sewing.trycloudflare.com"
+      "base": "https://confidentiality-hart-hitting-parenting.trycloudflare.com"
     }
   ]
 }
