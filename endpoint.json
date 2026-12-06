@@ -1,7 +1,7 @@
 {
-  "base": "https://will-compute-zen-empirical.trycloudflare.com",
+  "base": "https://hampton-professional-quarter-wool.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:28:32Z",
+  "updated": "2026-12-06T23:29:27Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://will-compute-zen-empirical.trycloudflare.com"
+      "base": "https://hampton-professional-quarter-wool.trycloudflare.com"
     }
   ]
 }
