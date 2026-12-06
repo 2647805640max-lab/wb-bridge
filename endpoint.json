@@ -1,7 +1,7 @@
 {
-  "base": "https://tools-packet-briefly-discipline.trycloudflare.com",
+  "base": "https://when-zus-gage-package.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T03:34:34Z",
+  "updated": "2026-12-06T03:36:17Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://tools-packet-briefly-discipline.trycloudflare.com"
+      "base": "https://when-zus-gage-package.trycloudflare.com"
     }
   ]
 }
