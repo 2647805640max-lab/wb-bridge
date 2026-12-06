@@ -1,7 +1,7 @@
 {
-  "base": "https://theories-meyer-cingular-preparing.trycloudflare.com",
+  "base": "https://moving-ted-flooring-fires.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:21:44Z",
+  "updated": "2026-12-06T23:22:49Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://theories-meyer-cingular-preparing.trycloudflare.com"
+      "base": "https://moving-ted-flooring-fires.trycloudflare.com"
     }
   ]
 }
