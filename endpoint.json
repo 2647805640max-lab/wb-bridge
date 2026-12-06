@@ -1,7 +1,7 @@
 {
-  "base": "https://offered-rca-initiatives-believe.trycloudflare.com",
+  "base": "https://dana-gained-bowling-cleaner.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T20:34:26Z",
+  "updated": "2026-12-06T20:35:14Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://offered-rca-initiatives-believe.trycloudflare.com"
+      "base": "https://dana-gained-bowling-cleaner.trycloudflare.com"
     }
   ]
 }
