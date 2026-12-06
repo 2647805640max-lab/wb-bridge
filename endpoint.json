@@ -1,7 +1,7 @@
 {
-  "base": "https://removable-automation-possibly-dash.trycloudflare.com",
+  "base": "https://paperbacks-jones-com-teeth.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T18:50:29Z",
+  "updated": "2026-12-06T18:51:20Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://removable-automation-possibly-dash.trycloudflare.com"
+      "base": "https://paperbacks-jones-com-teeth.trycloudflare.com"
     }
   ]
 }
