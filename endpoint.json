@@ -1,7 +1,7 @@
 {
-  "base": "https://performed-highlight-ways-martin.trycloudflare.com",
+  "base": "https://turn-conventional-wizard-routine.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:29:27Z",
+  "updated": "2026-12-06T00:30:09Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://performed-highlight-ways-martin.trycloudflare.com"
+      "base": "https://turn-conventional-wizard-routine.trycloudflare.com"
     }
   ]
 }
