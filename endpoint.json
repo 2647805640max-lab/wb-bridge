@@ -1,7 +1,7 @@
 {
-  "base": "https://outcome-icon-sitemap-enjoyed.trycloudflare.com",
+  "base": "https://resist-committees-launch-nancy.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T14:47:10Z",
+  "updated": "2026-12-06T14:51:33Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://outcome-icon-sitemap-enjoyed.trycloudflare.com"
+      "base": "https://resist-committees-launch-nancy.trycloudflare.com"
     }
   ]
 }
