@@ -1,7 +1,7 @@
 {
-  "base": "https://deluxe-care-ride-through.trycloudflare.com",
+  "base": "https://sorts-action-ping-current.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T12:47:28Z",
+  "updated": "2026-12-06T12:57:48Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://deluxe-care-ride-through.trycloudflare.com"
+      "base": "https://sorts-action-ping-current.trycloudflare.com"
     }
   ]
 }
