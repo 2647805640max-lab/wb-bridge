@@ -1,7 +1,7 @@
 {
-  "base": "https://junior-track-handled-martin.trycloudflare.com",
+  "base": "https://regime-comp-distinction-participants.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T21:50:31Z",
+  "updated": "2026-12-06T21:51:21Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://junior-track-handled-martin.trycloudflare.com"
+      "base": "https://regime-comp-distinction-participants.trycloudflare.com"
     }
   ]
 }
