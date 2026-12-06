@@ -1,7 +1,7 @@
 {
-  "base": "https://island-weddings-scenes-during.trycloudflare.com",
+  "base": "https://enclosure-where-stat-titled.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T19:07:47Z",
+  "updated": "2026-12-06T19:08:40Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://island-weddings-scenes-during.trycloudflare.com"
+      "base": "https://enclosure-where-stat-titled.trycloudflare.com"
     }
   ]
 }
