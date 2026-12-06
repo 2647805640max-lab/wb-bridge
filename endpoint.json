@@ -1,7 +1,7 @@
 {
-  "base": "https://exhibition-had-wool-swimming.trycloudflare.com",
+  "base": "https://second-states-hiv-canal.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T13:11:54Z",
+  "updated": "2026-12-06T13:33:34Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://exhibition-had-wool-swimming.trycloudflare.com"
+      "base": "https://second-states-hiv-canal.trycloudflare.com"
     }
   ]
 }
