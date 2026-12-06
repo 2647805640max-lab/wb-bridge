@@ -1,7 +1,7 @@
 {
-  "base": "https://aware-poultry-employment-energy.trycloudflare.com",
+  "base": "https://cleaners-edges-prot-new.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T08:17:06Z",
+  "updated": "2026-12-06T08:17:48Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://aware-poultry-employment-energy.trycloudflare.com"
+      "base": "https://cleaners-edges-prot-new.trycloudflare.com"
     }
   ]
 }
