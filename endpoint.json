@@ -1,7 +1,7 @@
 {
-  "base": "https://top-pet-charms-checked.trycloudflare.com",
+  "base": "https://belief-organizational-along-sacramento.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T22:10:53Z",
+  "updated": "2026-12-06T22:11:37Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://top-pet-charms-checked.trycloudflare.com"
+      "base": "https://belief-organizational-along-sacramento.trycloudflare.com"
     }
   ]
 }
