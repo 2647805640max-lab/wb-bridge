@@ -1,7 +1,7 @@
 {
-  "base": "https://belief-organizational-along-sacramento.trycloudflare.com",
+  "base": "https://hitting-hugh-submission-roulette.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T22:11:37Z",
+  "updated": "2026-12-06T22:12:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://belief-organizational-along-sacramento.trycloudflare.com"
+      "base": "https://hitting-hugh-submission-roulette.trycloudflare.com"
     }
   ]
 }
