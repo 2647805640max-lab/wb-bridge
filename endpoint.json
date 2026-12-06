@@ -1,7 +1,7 @@
 {
-  "base": "https://discussion-tennessee-tuning-precision.trycloudflare.com",
+  "base": "https://private-pendant-rebecca-gets.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T18:55:51Z",
+  "updated": "2026-12-06T18:56:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://discussion-tennessee-tuning-precision.trycloudflare.com"
+      "base": "https://private-pendant-rebecca-gets.trycloudflare.com"
     }
   ]
 }
