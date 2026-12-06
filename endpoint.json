@@ -1,7 +1,7 @@
 {
-  "base": "https://columnists-plugin-screw-eleven.trycloudflare.com",
+  "base": "https://asian-challenges-plasma-acne.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:26:11Z",
+  "updated": "2026-12-06T23:27:00Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://columnists-plugin-screw-eleven.trycloudflare.com"
+      "base": "https://asian-challenges-plasma-acne.trycloudflare.com"
     }
   ]
 }
