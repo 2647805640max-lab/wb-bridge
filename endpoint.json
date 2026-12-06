@@ -1,7 +1,7 @@
 {
-  "base": "https://emerald-cameron-experienced-nature.trycloudflare.com",
+  "base": "https://anna-ladder-productivity-inspection.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T14:23:54Z",
+  "updated": "2026-12-06T14:24:46Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://emerald-cameron-experienced-nature.trycloudflare.com"
+      "base": "https://anna-ladder-productivity-inspection.trycloudflare.com"
     }
   ]
 }
