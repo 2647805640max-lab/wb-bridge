@@ -1,7 +1,7 @@
 {
-  "base": "https://babies-dude-garbage-cited.trycloudflare.com",
+  "base": "https://lead-surge-frontier-linux.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T19:14:54Z",
+  "updated": "2026-12-06T20:22:55Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://babies-dude-garbage-cited.trycloudflare.com"
+      "base": "https://lead-surge-frontier-linux.trycloudflare.com"
     }
   ]
 }
