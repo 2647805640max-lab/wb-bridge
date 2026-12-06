@@ -1,11 +1,15 @@
 {
-  "base": "http://100.84.119.1:8210",
+  "base": "https://hollow-festivals-patricia-satellite.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T06:01:15Z",
+  "updated": "2026-12-06T07:06:50Z",
   "candidates": [
     {
       "name": "tailscale",
       "base": "http://100.84.119.1:8210"
+    },
+    {
+      "name": "tunnel",
+      "base": "https://hollow-festivals-patricia-satellite.trycloudflare.com"
     }
   ]
 }
