@@ -1,7 +1,7 @@
 {
-  "base": "https://relay-physical-property-employer.trycloudflare.com",
+  "base": "https://criterion-eagles-double-hampshire.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T08:52:43Z",
+  "updated": "2026-12-06T08:57:48Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://relay-physical-property-employer.trycloudflare.com"
+      "base": "https://criterion-eagles-double-hampshire.trycloudflare.com"
     }
   ]
 }
