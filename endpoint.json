@@ -1,7 +1,7 @@
 {
-  "base": "https://conscious-overview-cheque-cargo.trycloudflare.com",
+  "base": "https://visited-conviction-vehicles-pure.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T17:17:27Z",
+  "updated": "2026-12-06T17:18:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://conscious-overview-cheque-cargo.trycloudflare.com"
+      "base": "https://visited-conviction-vehicles-pure.trycloudflare.com"
     }
   ]
 }
