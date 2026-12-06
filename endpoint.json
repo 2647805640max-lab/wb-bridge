@@ -1,7 +1,7 @@
 {
-  "base": "https://emissions-facts-stood-psp.trycloudflare.com",
+  "base": "https://refinance-peninsula-seller-shops.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T12:59:21Z",
+  "updated": "2026-12-06T13:09:43Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://emissions-facts-stood-psp.trycloudflare.com"
+      "base": "https://refinance-peninsula-seller-shops.trycloudflare.com"
     }
   ]
 }
