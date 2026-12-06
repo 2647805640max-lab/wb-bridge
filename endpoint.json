@@ -1,7 +1,7 @@
 {
-  "base": "https://physiology-int-postings-layers.trycloudflare.com",
+  "base": "https://informative-estates-ghz-traditions.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T09:02:01Z",
+  "updated": "2026-12-06T09:03:05Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://physiology-int-postings-layers.trycloudflare.com"
+      "base": "https://informative-estates-ghz-traditions.trycloudflare.com"
     }
   ]
 }
