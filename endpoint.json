@@ -1,7 +1,7 @@
 {
-  "base": "https://pharmacology-indie-teachers-entrepreneurs.trycloudflare.com",
+  "base": "https://kurt-personalized-reaching-vocal.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:52:14Z",
+  "updated": "2026-12-06T01:52:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://pharmacology-indie-teachers-entrepreneurs.trycloudflare.com"
+      "base": "https://kurt-personalized-reaching-vocal.trycloudflare.com"
     }
   ]
 }
