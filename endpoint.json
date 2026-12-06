@@ -1,7 +1,7 @@
 {
-  "base": "https://including-ask-uncle-area.trycloudflare.com",
+  "base": "https://wider-yeast-graphical-accidents.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:40:17Z",
+  "updated": "2026-12-06T01:41:13Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://including-ask-uncle-area.trycloudflare.com"
+      "base": "https://wider-yeast-graphical-accidents.trycloudflare.com"
     }
   ]
 }
