@@ -1,7 +1,7 @@
 {
-  "base": "https://inputs-applicants-senator-developers.trycloudflare.com",
+  "base": "https://foreign-join-potter-ser.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:50:12Z",
+  "updated": "2026-12-06T01:50:55Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://inputs-applicants-senator-developers.trycloudflare.com"
+      "base": "https://foreign-join-potter-ser.trycloudflare.com"
     }
   ]
 }
