@@ -1,7 +1,7 @@
 {
-  "base": "https://acne-films-joyce-manuals.trycloudflare.com",
+  "base": "https://possess-comments-goal-tuition.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T17:37:51Z",
+  "updated": "2026-12-06T17:38:43Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://acne-films-joyce-manuals.trycloudflare.com"
+      "base": "https://possess-comments-goal-tuition.trycloudflare.com"
     }
   ]
 }
