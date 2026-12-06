@@ -1,7 +1,7 @@
 {
-  "base": "https://lane-recovered-corporate-tops.trycloudflare.com",
+  "base": "https://suzuki-todd-newer-qualifications.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T10:10:09Z",
+  "updated": "2026-12-06T10:11:15Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://lane-recovered-corporate-tops.trycloudflare.com"
+      "base": "https://suzuki-todd-newer-qualifications.trycloudflare.com"
     }
   ]
 }
