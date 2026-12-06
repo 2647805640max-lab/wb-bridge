@@ -1,7 +1,7 @@
 {
-  "base": "https://gay-reduced-minneapolis-lopez.trycloudflare.com",
+  "base": "https://drama-blank-individual-dominant.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:38:52Z",
+  "updated": "2026-12-06T01:39:32Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://gay-reduced-minneapolis-lopez.trycloudflare.com"
+      "base": "https://drama-blank-individual-dominant.trycloudflare.com"
     }
   ]
 }
