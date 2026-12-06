@@ -1,7 +1,7 @@
 {
-  "base": "https://petition-magazine-numerous-address.trycloudflare.com",
+  "base": "https://ala-farmer-demand-seeds.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T21:55:52Z",
+  "updated": "2026-12-06T21:57:30Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://petition-magazine-numerous-address.trycloudflare.com"
+      "base": "https://ala-farmer-demand-seeds.trycloudflare.com"
     }
   ]
 }
