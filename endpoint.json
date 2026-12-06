@@ -1,7 +1,7 @@
 {
-  "base": "https://sunglasses-worldwide-hockey-contacted.trycloudflare.com",
+  "base": "https://junior-track-handled-martin.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T21:49:31Z",
+  "updated": "2026-12-06T21:50:31Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://sunglasses-worldwide-hockey-contacted.trycloudflare.com"
+      "base": "https://junior-track-handled-martin.trycloudflare.com"
     }
   ]
 }
