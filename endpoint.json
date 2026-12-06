@@ -1,7 +1,7 @@
 {
-  "base": "https://otherwise-along-cottages-allows.trycloudflare.com",
+  "base": "https://charges-marina-prepare-latina.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T19:10:13Z",
+  "updated": "2026-12-06T19:11:10Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://otherwise-along-cottages-allows.trycloudflare.com"
+      "base": "https://charges-marina-prepare-latina.trycloudflare.com"
     }
   ]
 }
