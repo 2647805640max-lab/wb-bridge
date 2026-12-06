@@ -1,7 +1,7 @@
 {
-  "base": "https://warm-told-entirely-refer.trycloudflare.com",
+  "base": "https://follow-fcc-operate-varieties.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T03:28:23Z",
+  "updated": "2026-12-06T03:29:03Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://warm-told-entirely-refer.trycloudflare.com"
+      "base": "https://follow-fcc-operate-varieties.trycloudflare.com"
     }
   ]
 }
