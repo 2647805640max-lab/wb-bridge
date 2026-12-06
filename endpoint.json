@@ -1,7 +1,7 @@
 {
-  "base": "https://aka-values-parcel-officials.trycloudflare.com",
+  "base": "https://fog-measurements-tolerance-ordinary.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T18:57:34Z",
+  "updated": "2026-12-06T18:58:39Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://aka-values-parcel-officials.trycloudflare.com"
+      "base": "https://fog-measurements-tolerance-ordinary.trycloudflare.com"
     }
   ]
 }
