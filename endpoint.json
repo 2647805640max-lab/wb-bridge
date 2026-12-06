@@ -1,7 +1,7 @@
 {
-  "base": "https://fun-lawn-signals-makeup.trycloudflare.com",
+  "base": "https://emissions-facts-stood-psp.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T12:58:41Z",
+  "updated": "2026-12-06T12:59:21Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://fun-lawn-signals-makeup.trycloudflare.com"
+      "base": "https://emissions-facts-stood-psp.trycloudflare.com"
     }
   ]
 }
