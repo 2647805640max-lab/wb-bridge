@@ -1,7 +1,7 @@
 {
-  "base": "https://grand-beautifully-trustees-vintage.trycloudflare.com",
+  "base": "https://columnists-plugin-screw-eleven.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:25:22Z",
+  "updated": "2026-12-06T23:26:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://grand-beautifully-trustees-vintage.trycloudflare.com"
+      "base": "https://columnists-plugin-screw-eleven.trycloudflare.com"
     }
   ]
 }
