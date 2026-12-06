@@ -1,7 +1,7 @@
 {
-  "base": "https://fall-overview-yrs-converted.trycloudflare.com",
+  "base": "https://maintains-import-bridal-appointment.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T07:34:53Z",
+  "updated": "2026-12-06T07:38:59Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://fall-overview-yrs-converted.trycloudflare.com"
+      "base": "https://maintains-import-bridal-appointment.trycloudflare.com"
     }
   ]
 }
