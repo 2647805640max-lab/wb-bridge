@@ -1,7 +1,7 @@
 {
-  "base": "https://browser-fat-antonio-beverages.trycloudflare.com",
+  "base": "https://biography-mac-hepatitis-compile.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:47:04Z",
+  "updated": "2026-12-06T01:47:43Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://browser-fat-antonio-beverages.trycloudflare.com"
+      "base": "https://biography-mac-hepatitis-compile.trycloudflare.com"
     }
   ]
 }
