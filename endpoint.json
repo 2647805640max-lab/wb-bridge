@@ -1,7 +1,7 @@
 {
-  "base": "https://yeah-quarters-comparative-fixed.trycloudflare.com",
+  "base": "https://governor-hazards-birds-kde.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T21:46:55Z",
+  "updated": "2026-12-06T21:47:46Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://yeah-quarters-comparative-fixed.trycloudflare.com"
+      "base": "https://governor-hazards-birds-kde.trycloudflare.com"
     }
   ]
 }
