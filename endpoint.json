@@ -1,7 +1,7 @@
 {
-  "base": "https://duration-bottles-cosmetics-nobody.trycloudflare.com",
+  "base": "https://unlikely-msg-before-standard.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T12:32:22Z",
+  "updated": "2026-12-06T12:33:03Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://duration-bottles-cosmetics-nobody.trycloudflare.com"
+      "base": "https://unlikely-msg-before-standard.trycloudflare.com"
     }
   ]
 }
