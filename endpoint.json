@@ -1,7 +1,7 @@
 {
-  "base": "https://within-software-decorating-fee.trycloudflare.com",
+  "base": "https://mails-grab-millennium-gamma.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T05:03:16Z",
+  "updated": "2026-12-06T05:03:57Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://within-software-decorating-fee.trycloudflare.com"
+      "base": "https://mails-grab-millennium-gamma.trycloudflare.com"
     }
   ]
 }
