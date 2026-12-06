@@ -1,7 +1,7 @@
 {
-  "base": "https://hollow-festivals-patricia-satellite.trycloudflare.com",
+  "base": "https://novel-appendix-resources-roller.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T07:06:50Z",
+  "updated": "2026-12-06T07:07:32Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://hollow-festivals-patricia-satellite.trycloudflare.com"
+      "base": "https://novel-appendix-resources-roller.trycloudflare.com"
     }
   ]
 }
