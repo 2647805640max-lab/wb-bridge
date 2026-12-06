@@ -1,7 +1,7 @@
 {
-  "base": "https://informative-polo-dayton-lady.trycloudflare.com",
+  "base": "https://reliability-fall-revenues-counting.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T05:16:39Z",
+  "updated": "2026-12-06T05:17:20Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://informative-polo-dayton-lady.trycloudflare.com"
+      "base": "https://reliability-fall-revenues-counting.trycloudflare.com"
     }
   ]
 }
