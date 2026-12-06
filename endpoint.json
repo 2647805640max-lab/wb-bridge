@@ -1,7 +1,7 @@
 {
-  "base": "https://none-history-copyrighted-dim.trycloudflare.com",
+  "base": "https://during-gossip-storage-pieces.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T10:11:56Z",
+  "updated": "2026-12-06T10:13:44Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://none-history-copyrighted-dim.trycloudflare.com"
+      "base": "https://during-gossip-storage-pieces.trycloudflare.com"
     }
   ]
 }
