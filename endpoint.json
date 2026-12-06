@@ -1,7 +1,7 @@
 {
-  "base": "https://drama-blank-individual-dominant.trycloudflare.com",
+  "base": "https://including-ask-uncle-area.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:39:32Z",
+  "updated": "2026-12-06T01:40:17Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://drama-blank-individual-dominant.trycloudflare.com"
+      "base": "https://including-ask-uncle-area.trycloudflare.com"
     }
   ]
 }
