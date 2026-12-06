@@ -1,7 +1,7 @@
 {
-  "base": "https://application-syracuse-arrived-jackets.trycloudflare.com",
+  "base": "https://disclaimers-gabriel-greatly-attorney.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T19:01:34Z",
+  "updated": "2026-12-06T19:03:18Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://application-syracuse-arrived-jackets.trycloudflare.com"
+      "base": "https://disclaimers-gabriel-greatly-attorney.trycloudflare.com"
     }
   ]
 }
