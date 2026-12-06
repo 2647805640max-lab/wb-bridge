@@ -1,7 +1,7 @@
 {
-  "base": "https://belong-arthur-fantasy-corner.trycloudflare.com",
+  "base": "https://schema-sticker-simpson-worldwide.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T20:31:53Z",
+  "updated": "2026-12-06T20:33:25Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://belong-arthur-fantasy-corner.trycloudflare.com"
+      "base": "https://schema-sticker-simpson-worldwide.trycloudflare.com"
     }
   ]
 }
