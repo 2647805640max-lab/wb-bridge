@@ -1,7 +1,7 @@
 {
-  "base": "https://balloon-lol-stamps-reduces.trycloudflare.com",
+  "base": "https://pharmaceutical-jefferson-antonio-firewire.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T03:37:35Z",
+  "updated": "2026-12-06T03:48:00Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://balloon-lol-stamps-reduces.trycloudflare.com"
+      "base": "https://pharmaceutical-jefferson-antonio-firewire.trycloudflare.com"
     }
   ]
 }
