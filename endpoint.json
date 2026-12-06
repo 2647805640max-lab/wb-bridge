@@ -1,7 +1,7 @@
 {
-  "base": "https://glenn-classics-reid-operational.trycloudflare.com",
+  "base": "https://controlling-belongs-must-laid.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T20:23:44Z",
+  "updated": "2026-12-06T20:24:43Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://glenn-classics-reid-operational.trycloudflare.com"
+      "base": "https://controlling-belongs-must-laid.trycloudflare.com"
     }
   ]
 }
