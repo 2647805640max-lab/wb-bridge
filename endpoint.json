@@ -1,7 +1,7 @@
 {
-  "base": "https://cursor-contained-construction-toner.trycloudflare.com",
+  "base": "https://debut-bras-commonwealth-fort.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T15:05:00Z",
+  "updated": "2026-12-06T15:05:45Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://cursor-contained-construction-toner.trycloudflare.com"
+      "base": "https://debut-bras-commonwealth-fort.trycloudflare.com"
     }
   ]
 }
