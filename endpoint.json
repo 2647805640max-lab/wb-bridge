@@ -1,7 +1,7 @@
 {
-  "base": "https://michael-cornwall-although-gets.trycloudflare.com",
+  "base": "https://midwest-obtaining-puzzles-proc.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T10:23:48Z",
+  "updated": "2026-12-06T10:24:35Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://michael-cornwall-although-gets.trycloudflare.com"
+      "base": "https://midwest-obtaining-puzzles-proc.trycloudflare.com"
     }
   ]
 }
