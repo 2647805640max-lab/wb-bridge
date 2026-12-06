@@ -1,7 +1,7 @@
 {
-  "base": "https://organization-pts-plastics-advisory.trycloudflare.com",
+  "base": "https://replaced-sociology-basically-ultra.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:53:38Z",
+  "updated": "2026-12-06T01:54:34Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://organization-pts-plastics-advisory.trycloudflare.com"
+      "base": "https://replaced-sociology-basically-ultra.trycloudflare.com"
     }
   ]
 }
