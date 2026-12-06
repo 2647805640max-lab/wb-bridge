@@ -1,7 +1,7 @@
 {
-  "base": "https://subscription-grass-observation-vintage.trycloudflare.com",
+  "base": "https://mirror-reproduce-musical-sewing.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:32:45Z",
+  "updated": "2026-12-06T23:33:38Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://subscription-grass-observation-vintage.trycloudflare.com"
+      "base": "https://mirror-reproduce-musical-sewing.trycloudflare.com"
     }
   ]
 }
