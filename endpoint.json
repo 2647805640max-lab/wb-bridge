@@ -1,7 +1,7 @@
 {
-  "base": "https://duties-ballet-casa-exists.trycloudflare.com",
+  "base": "https://eliminate-elementary-slowly-packages.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T07:44:51Z",
+  "updated": "2026-12-06T07:55:16Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://duties-ballet-casa-exists.trycloudflare.com"
+      "base": "https://eliminate-elementary-slowly-packages.trycloudflare.com"
     }
   ]
 }
