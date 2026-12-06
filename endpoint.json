@@ -1,7 +1,7 @@
 {
-  "base": "https://wow-respective-showtimes-diana.trycloudflare.com",
+  "base": "https://acne-films-joyce-manuals.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T17:33:49Z",
+  "updated": "2026-12-06T17:37:51Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://wow-respective-showtimes-diana.trycloudflare.com"
+      "base": "https://acne-films-joyce-manuals.trycloudflare.com"
     }
   ]
 }
