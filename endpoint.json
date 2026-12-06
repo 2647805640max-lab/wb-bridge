@@ -1,7 +1,7 @@
 {
-  "base": "https://controlling-belongs-must-laid.trycloudflare.com",
+  "base": "https://cube-having-mai-norfolk.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T20:24:43Z",
+  "updated": "2026-12-06T20:25:29Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://controlling-belongs-must-laid.trycloudflare.com"
+      "base": "https://cube-having-mai-norfolk.trycloudflare.com"
     }
   ]
 }
