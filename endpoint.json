@@ -1,7 +1,7 @@
 {
-  "base": "https://coalition-antivirus-pays-please.trycloudflare.com",
+  "base": "https://upgrading-observer-cio-particular.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T15:30:12Z",
+  "updated": "2026-12-06T15:32:04Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://coalition-antivirus-pays-please.trycloudflare.com"
+      "base": "https://upgrading-observer-cio-particular.trycloudflare.com"
     }
   ]
 }
