@@ -1,7 +1,7 @@
 {
-  "base": "https://reductions-situation-vatican-probe.trycloudflare.com",
+  "base": "https://belt-overcome-abs-grams.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:37:22Z",
+  "updated": "2026-12-06T23:38:19Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://reductions-situation-vatican-probe.trycloudflare.com"
+      "base": "https://belt-overcome-abs-grams.trycloudflare.com"
     }
   ]
 }
