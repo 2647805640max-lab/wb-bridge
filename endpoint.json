@@ -1,7 +1,7 @@
 {
-  "base": "https://commissioners-railroad-covered-smile.trycloudflare.com",
+  "base": "https://flip-vermont-foster-else.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T05:15:10Z",
+  "updated": "2026-12-06T05:15:49Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://commissioners-railroad-covered-smile.trycloudflare.com"
+      "base": "https://flip-vermont-foster-else.trycloudflare.com"
     }
   ]
 }
