@@ -1,7 +1,7 @@
 {
-  "base": "https://fairfield-promotion-quotations-suggestions.trycloudflare.com",
+  "base": "https://baker-administrative-collectibles-limitations.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T03:26:52Z",
+  "updated": "2026-12-06T03:27:32Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://fairfield-promotion-quotations-suggestions.trycloudflare.com"
+      "base": "https://baker-administrative-collectibles-limitations.trycloudflare.com"
     }
   ]
 }
