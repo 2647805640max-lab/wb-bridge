@@ -1,7 +1,7 @@
 {
-  "base": "https://plans-wilderness-decrease-perhaps.trycloudflare.com",
+  "base": "https://cow-restored-volunteer-dans.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T19:04:59Z",
+  "updated": "2026-12-06T19:05:43Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://plans-wilderness-decrease-perhaps.trycloudflare.com"
+      "base": "https://cow-restored-volunteer-dans.trycloudflare.com"
     }
   ]
 }
