@@ -1,7 +1,7 @@
 {
-  "base": "https://len-thou-sky-parameters.trycloudflare.com",
+  "base": "https://pit-compliant-aims-mar.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T22:06:56Z",
+  "updated": "2026-12-06T22:07:42Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://len-thou-sky-parameters.trycloudflare.com"
+      "base": "https://pit-compliant-aims-mar.trycloudflare.com"
     }
   ]
 }
