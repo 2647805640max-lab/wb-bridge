@@ -1,7 +1,7 @@
 {
-  "base": "https://sorts-action-ping-current.trycloudflare.com",
+  "base": "https://fun-lawn-signals-makeup.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T12:57:48Z",
+  "updated": "2026-12-06T12:58:41Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://sorts-action-ping-current.trycloudflare.com"
+      "base": "https://fun-lawn-signals-makeup.trycloudflare.com"
     }
   ]
 }
