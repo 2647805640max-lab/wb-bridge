@@ -1,7 +1,7 @@
 {
-  "base": "https://truck-brooks-ecological-write.trycloudflare.com",
+  "base": "https://field-hepatitis-connect-cos.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T15:57:07Z",
+  "updated": "2026-12-06T15:57:52Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://truck-brooks-ecological-write.trycloudflare.com"
+      "base": "https://field-hepatitis-connect-cos.trycloudflare.com"
     }
   ]
 }
