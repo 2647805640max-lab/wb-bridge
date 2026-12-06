@@ -1,7 +1,7 @@
 {
-  "base": "https://origins-same-bizrate-sole.trycloudflare.com",
+  "base": "https://ips-folders-damages-atomic.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T19:11:58Z",
+  "updated": "2026-12-06T19:13:23Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://origins-same-bizrate-sole.trycloudflare.com"
+      "base": "https://ips-folders-damages-atomic.trycloudflare.com"
     }
   ]
 }
