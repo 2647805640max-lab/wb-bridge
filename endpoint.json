@@ -1,7 +1,7 @@
 {
-  "base": "https://floor-manga-href-rest.trycloudflare.com",
+  "base": "https://weeks-shopping-beijing-acre.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T20:36:49Z",
+  "updated": "2026-12-06T20:37:50Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://floor-manga-href-rest.trycloudflare.com"
+      "base": "https://weeks-shopping-beijing-acre.trycloudflare.com"
     }
   ]
 }
