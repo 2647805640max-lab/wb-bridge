@@ -1,7 +1,7 @@
 {
-  "base": "https://surf-phrase-sleep-losses.trycloudflare.com",
+  "base": "https://petition-magazine-numerous-address.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T21:54:54Z",
+  "updated": "2026-12-06T21:55:52Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://surf-phrase-sleep-losses.trycloudflare.com"
+      "base": "https://petition-magazine-numerous-address.trycloudflare.com"
     }
   ]
 }
