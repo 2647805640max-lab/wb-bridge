@@ -1,7 +1,7 @@
 {
-  "base": "https://court-suite-sussex-announcements.trycloudflare.com",
+  "base": "https://bag-simple-stuck-millions.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T05:35:49Z",
+  "updated": "2026-12-06T05:36:53Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://court-suite-sussex-announcements.trycloudflare.com"
+      "base": "https://bag-simple-stuck-millions.trycloudflare.com"
     }
   ]
 }
