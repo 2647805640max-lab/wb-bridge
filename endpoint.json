@@ -1,7 +1,7 @@
 {
-  "base": "https://grown-tasks-democrat-rfc.trycloudflare.com",
+  "base": "https://canberra-advisor-vampire-supporting.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T22:02:51Z",
+  "updated": "2026-12-06T22:03:37Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://grown-tasks-democrat-rfc.trycloudflare.com"
+      "base": "https://canberra-advisor-vampire-supporting.trycloudflare.com"
     }
   ]
 }
