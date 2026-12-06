@@ -1,7 +1,7 @@
 {
-  "base": "https://ted-arrangement-instantly-beginning.trycloudflare.com",
+  "base": "https://executed-inquire-slim-made.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T07:20:22Z",
+  "updated": "2026-12-06T07:31:43Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://ted-arrangement-instantly-beginning.trycloudflare.com"
+      "base": "https://executed-inquire-slim-made.trycloudflare.com"
     }
   ]
 }
