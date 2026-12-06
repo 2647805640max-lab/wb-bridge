@@ -1,15 +1,11 @@
 {
-  "base": "https://bag-simple-stuck-millions.trycloudflare.com",
+  "base": "http://100.84.119.1:8210",
   "model": "qwen36",
-  "updated": "2026-12-06T05:36:53Z",
+  "updated": "2026-12-06T06:01:15Z",
   "candidates": [
     {
       "name": "tailscale",
       "base": "http://100.84.119.1:8210"
-    },
-    {
-      "name": "tunnel",
-      "base": "https://bag-simple-stuck-millions.trycloudflare.com"
     }
   ]
 }
