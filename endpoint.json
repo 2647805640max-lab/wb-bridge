@@ -1,7 +1,7 @@
 {
-  "base": "https://reported-area-hwy-together.trycloudflare.com",
+  "base": "https://pharmacology-indie-teachers-entrepreneurs.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:51:35Z",
+  "updated": "2026-12-06T01:52:14Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://reported-area-hwy-together.trycloudflare.com"
+      "base": "https://pharmacology-indie-teachers-entrepreneurs.trycloudflare.com"
     }
   ]
 }
