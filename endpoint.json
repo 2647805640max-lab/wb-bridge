@@ -1,7 +1,7 @@
 {
-  "base": "https://hints-needs-requested-chester.trycloudflare.com",
+  "base": "https://bucks-types-cartridge-geology.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T03:03:45Z",
+  "updated": "2026-12-06T03:05:28Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://hints-needs-requested-chester.trycloudflare.com"
+      "base": "https://bucks-types-cartridge-geology.trycloudflare.com"
     }
   ]
 }
