@@ -1,7 +1,7 @@
 {
-  "base": "https://etc-she-viewpicture-andreas.trycloudflare.com",
+  "base": "https://experiment-swaziland-relief-slideshow.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T08:30:40Z",
+  "updated": "2026-12-06T08:34:50Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://etc-she-viewpicture-andreas.trycloudflare.com"
+      "base": "https://experiment-swaziland-relief-slideshow.trycloudflare.com"
     }
   ]
 }
