@@ -1,7 +1,7 @@
 {
-  "base": "https://informative-estates-ghz-traditions.trycloudflare.com",
+  "base": "https://lane-recovered-corporate-tops.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T09:03:05Z",
+  "updated": "2026-12-06T10:10:09Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://informative-estates-ghz-traditions.trycloudflare.com"
+      "base": "https://lane-recovered-corporate-tops.trycloudflare.com"
     }
   ]
 }
