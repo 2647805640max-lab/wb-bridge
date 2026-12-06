@@ -1,7 +1,7 @@
 {
-  "base": "https://resist-committees-launch-nancy.trycloudflare.com",
+  "base": "https://alaska-equilibrium-accessories-tech.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T14:51:33Z",
+  "updated": "2026-12-06T14:55:39Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://resist-committees-launch-nancy.trycloudflare.com"
+      "base": "https://alaska-equilibrium-accessories-tech.trycloudflare.com"
     }
   ]
 }
