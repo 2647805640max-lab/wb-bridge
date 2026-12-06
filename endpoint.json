@@ -1,7 +1,7 @@
 {
-  "base": "https://indicators-findlaw-toronto-pharmacology.trycloudflare.com",
+  "base": "https://priorities-cabinet-arabic-rear.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:18:13Z",
+  "updated": "2026-12-06T00:18:52Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://indicators-findlaw-toronto-pharmacology.trycloudflare.com"
+      "base": "https://priorities-cabinet-arabic-rear.trycloudflare.com"
     }
   ]
 }
