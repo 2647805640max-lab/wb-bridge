@@ -1,7 +1,7 @@
 {
-  "base": "https://pit-compliant-aims-mar.trycloudflare.com",
+  "base": "https://wildlife-opinion-feel-jamie.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T22:07:42Z",
+  "updated": "2026-12-06T22:09:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://pit-compliant-aims-mar.trycloudflare.com"
+      "base": "https://wildlife-opinion-feel-jamie.trycloudflare.com"
     }
   ]
 }
