@@ -1,7 +1,7 @@
 {
-  "base": "https://transition-homes-vast-newer.trycloudflare.com",
+  "base": "https://within-software-decorating-fee.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T04:59:06Z",
+  "updated": "2026-12-06T05:03:16Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://transition-homes-vast-newer.trycloudflare.com"
+      "base": "https://within-software-decorating-fee.trycloudflare.com"
     }
   ]
 }
