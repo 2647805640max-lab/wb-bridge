@@ -1,7 +1,7 @@
 {
-  "base": "https://december-floral-organizations-interactions.trycloudflare.com",
+  "base": "https://michael-cornwall-although-gets.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T10:23:09Z",
+  "updated": "2026-12-06T10:23:48Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://december-floral-organizations-interactions.trycloudflare.com"
+      "base": "https://michael-cornwall-although-gets.trycloudflare.com"
     }
   ]
 }
