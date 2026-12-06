@@ -1,7 +1,7 @@
 {
-  "base": "https://bold-chemistry-abraham-constitutional.trycloudflare.com",
+  "base": "https://application-syracuse-arrived-jackets.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T19:00:23Z",
+  "updated": "2026-12-06T19:01:34Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://bold-chemistry-abraham-constitutional.trycloudflare.com"
+      "base": "https://application-syracuse-arrived-jackets.trycloudflare.com"
     }
   ]
 }
