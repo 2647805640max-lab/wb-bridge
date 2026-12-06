@@ -1,7 +1,7 @@
 {
-  "base": "https://hitting-hugh-submission-roulette.trycloudflare.com",
+  "base": "https://theories-meyer-cingular-preparing.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T22:12:54Z",
+  "updated": "2026-12-06T23:21:44Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://hitting-hugh-submission-roulette.trycloudflare.com"
+      "base": "https://theories-meyer-cingular-preparing.trycloudflare.com"
     }
   ]
 }
