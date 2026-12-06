@@ -1,7 +1,7 @@
 {
-  "base": "https://foreign-join-potter-ser.trycloudflare.com",
+  "base": "https://reported-area-hwy-together.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:50:55Z",
+  "updated": "2026-12-06T01:51:35Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://foreign-join-potter-ser.trycloudflare.com"
+      "base": "https://reported-area-hwy-together.trycloudflare.com"
     }
   ]
 }
