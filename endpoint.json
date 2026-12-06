@@ -1,7 +1,7 @@
 {
-  "base": "https://kent-church-equation-singer.trycloudflare.com",
+  "base": "https://deluxe-care-ride-through.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T12:43:26Z",
+  "updated": "2026-12-06T12:47:28Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://kent-church-equation-singer.trycloudflare.com"
+      "base": "https://deluxe-care-ride-through.trycloudflare.com"
     }
   ]
 }
