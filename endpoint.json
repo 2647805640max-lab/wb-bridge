@@ -1,7 +1,7 @@
 {
-  "base": "https://bonds-harrison-depend-wild.trycloudflare.com",
+  "base": "https://burst-cedar-joy-warcraft.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T20:27:02Z",
+  "updated": "2026-12-06T20:27:46Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://bonds-harrison-depend-wild.trycloudflare.com"
+      "base": "https://burst-cedar-joy-warcraft.trycloudflare.com"
     }
   ]
 }
