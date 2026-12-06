@@ -1,7 +1,7 @@
 {
-  "base": "https://candles-begins-constant-postcards.trycloudflare.com",
+  "base": "https://island-weddings-scenes-during.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T19:06:57Z",
+  "updated": "2026-12-06T19:07:47Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://candles-begins-constant-postcards.trycloudflare.com"
+      "base": "https://island-weddings-scenes-during.trycloudflare.com"
     }
   ]
 }
