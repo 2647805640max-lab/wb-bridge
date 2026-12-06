@@ -1,7 +1,7 @@
 {
-  "base": "https://metabolism-remain-bedford-euro.trycloudflare.com",
+  "base": "https://order-votes-bass-motherboard.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:12:08Z",
+  "updated": "2026-12-06T00:12:47Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://metabolism-remain-bedford-euro.trycloudflare.com"
+      "base": "https://order-votes-bass-motherboard.trycloudflare.com"
     }
   ]
 }
