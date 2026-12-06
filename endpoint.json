@@ -1,7 +1,7 @@
 {
-  "base": "https://seven-conversion-mike-timber.trycloudflare.com",
+  "base": "https://belong-arthur-fantasy-corner.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T20:31:08Z",
+  "updated": "2026-12-06T20:31:53Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://seven-conversion-mike-timber.trycloudflare.com"
+      "base": "https://belong-arthur-fantasy-corner.trycloudflare.com"
     }
   ]
 }
