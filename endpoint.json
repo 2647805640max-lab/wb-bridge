@@ -1,7 +1,7 @@
 {
-  "base": "https://vids-opt-promoted-writes.trycloudflare.com",
+  "base": "https://ensemble-rain-diana-escape.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T15:51:29Z",
+  "updated": "2026-12-06T15:52:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://vids-opt-promoted-writes.trycloudflare.com"
+      "base": "https://ensemble-rain-diana-escape.trycloudflare.com"
     }
   ]
 }
