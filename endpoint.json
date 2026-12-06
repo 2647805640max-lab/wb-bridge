@@ -1,7 +1,7 @@
 {
-  "base": "https://enclosed-environment-trust-experiment.trycloudflare.com",
+  "base": "https://shoe-incomplete-parade-school.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:21:28Z",
+  "updated": "2026-12-06T00:22:08Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://enclosed-environment-trust-experiment.trycloudflare.com"
+      "base": "https://shoe-incomplete-parade-school.trycloudflare.com"
     }
   ]
 }
