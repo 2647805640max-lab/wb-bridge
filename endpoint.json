@@ -1,7 +1,7 @@
 {
-  "base": "https://sauce-bubble-congressional-commissions.trycloudflare.com",
+  "base": "https://will-compute-zen-empirical.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:27:48Z",
+  "updated": "2026-12-06T23:28:32Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://sauce-bubble-congressional-commissions.trycloudflare.com"
+      "base": "https://will-compute-zen-empirical.trycloudflare.com"
     }
   ]
 }
