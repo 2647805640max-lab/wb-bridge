@@ -1,7 +1,7 @@
 {
-  "base": "https://dresses-emissions-paxil-sticker.trycloudflare.com",
+  "base": "https://surf-phrase-sleep-losses.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T21:53:40Z",
+  "updated": "2026-12-06T21:54:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://dresses-emissions-paxil-sticker.trycloudflare.com"
+      "base": "https://surf-phrase-sleep-losses.trycloudflare.com"
     }
   ]
 }
