@@ -1,7 +1,7 @@
 {
-  "base": "https://cleaners-edges-prot-new.trycloudflare.com",
+  "base": "https://according-asks-signed-highlights.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T08:17:48Z",
+  "updated": "2026-12-06T08:18:39Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://cleaners-edges-prot-new.trycloudflare.com"
+      "base": "https://according-asks-signed-highlights.trycloudflare.com"
     }
   ]
 }
