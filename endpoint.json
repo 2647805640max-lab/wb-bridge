@@ -1,7 +1,7 @@
 {
-  "base": "https://licenses-managed-plant-personal.trycloudflare.com",
+  "base": "https://leonard-representation-branches-supporters.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T17:19:13Z",
+  "updated": "2026-12-06T17:19:55Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://licenses-managed-plant-personal.trycloudflare.com"
+      "base": "https://leonard-representation-branches-supporters.trycloudflare.com"
     }
   ]
 }
