@@ -1,7 +1,7 @@
 {
-  "base": "https://stronger-reward-jimmy-promotion.trycloudflare.com",
+  "base": "https://jeff-emission-arizona-races.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T18:53:31Z",
+  "updated": "2026-12-06T18:54:18Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://stronger-reward-jimmy-promotion.trycloudflare.com"
+      "base": "https://jeff-emission-arizona-races.trycloudflare.com"
     }
   ]
 }
