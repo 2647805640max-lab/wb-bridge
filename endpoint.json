@@ -1,7 +1,7 @@
 {
-  "base": "https://ensure-restoration-significant-oriented.trycloudflare.com",
+  "base": "https://index-expense-phd-scripts.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T08:46:52Z",
+  "updated": "2026-12-06T08:51:03Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://ensure-restoration-significant-oriented.trycloudflare.com"
+      "base": "https://index-expense-phd-scripts.trycloudflare.com"
     }
   ]
 }
