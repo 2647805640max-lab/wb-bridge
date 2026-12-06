@@ -1,7 +1,7 @@
 {
-  "base": "https://dana-gained-bowling-cleaner.trycloudflare.com",
+  "base": "https://older-oliver-liable-each.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T20:35:14Z",
+  "updated": "2026-12-06T20:35:55Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://dana-gained-bowling-cleaner.trycloudflare.com"
+      "base": "https://older-oliver-liable-each.trycloudflare.com"
     }
   ]
 }
