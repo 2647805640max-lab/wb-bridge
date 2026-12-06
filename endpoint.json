@@ -1,7 +1,7 @@
 {
-  "base": "https://instructor-folding-gossip-admissions.trycloudflare.com",
+  "base": "https://knight-gotten-allows-brochure.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:42:45Z",
+  "updated": "2026-12-06T01:43:25Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://instructor-folding-gossip-admissions.trycloudflare.com"
+      "base": "https://knight-gotten-allows-brochure.trycloudflare.com"
     }
   ]
 }
