@@ -1,7 +1,7 @@
 {
-  "base": "https://geology-mark-compatible-urgent.trycloudflare.com",
+  "base": "https://sunglasses-worldwide-hockey-contacted.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T21:48:32Z",
+  "updated": "2026-12-06T21:49:31Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://geology-mark-compatible-urgent.trycloudflare.com"
+      "base": "https://sunglasses-worldwide-hockey-contacted.trycloudflare.com"
     }
   ]
 }
