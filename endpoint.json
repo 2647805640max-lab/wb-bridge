@@ -1,7 +1,7 @@
 {
-  "base": "https://schemes-instructor-hydrogen-aged.trycloudflare.com",
+  "base": "https://newspaper-durham-reduced-manufacturing.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T21:58:12Z",
+  "updated": "2026-12-06T21:58:59Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://schemes-instructor-hydrogen-aged.trycloudflare.com"
+      "base": "https://newspaper-durham-reduced-manufacturing.trycloudflare.com"
     }
   ]
 }
