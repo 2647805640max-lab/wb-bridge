@@ -1,7 +1,7 @@
 {
-  "base": "https://donate-hottest-accepted-feb.trycloudflare.com",
+  "base": "https://introducing-orchestra-addressing-editorial.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T10:42:54Z",
+  "updated": "2026-12-06T10:43:35Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://donate-hottest-accepted-feb.trycloudflare.com"
+      "base": "https://introducing-orchestra-addressing-editorial.trycloudflare.com"
     }
   ]
 }
