@@ -1,7 +1,7 @@
 {
-  "base": "https://null-peers-legs-wilson.trycloudflare.com",
+  "base": "https://urban-printing-staying-swimming.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:26:00Z",
+  "updated": "2026-12-06T00:27:44Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://null-peers-legs-wilson.trycloudflare.com"
+      "base": "https://urban-printing-staying-swimming.trycloudflare.com"
     }
   ]
 }
