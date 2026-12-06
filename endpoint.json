@@ -1,7 +1,7 @@
 {
-  "base": "https://models-preston-ecommerce-newly.trycloudflare.com",
+  "base": "https://vid-sake-wash-appliance.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T18:52:03Z",
+  "updated": "2026-12-06T18:52:47Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://models-preston-ecommerce-newly.trycloudflare.com"
+      "base": "https://vid-sake-wash-appliance.trycloudflare.com"
     }
   ]
 }
