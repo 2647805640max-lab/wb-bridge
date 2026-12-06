@@ -1,7 +1,7 @@
 {
-  "base": "https://novel-appendix-resources-roller.trycloudflare.com",
+  "base": "https://loved-framework-willing-poet.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T07:07:32Z",
+  "updated": "2026-12-06T07:17:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://novel-appendix-resources-roller.trycloudflare.com"
+      "base": "https://loved-framework-willing-poet.trycloudflare.com"
     }
   ]
 }
