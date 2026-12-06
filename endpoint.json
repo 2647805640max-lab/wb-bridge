@@ -1,7 +1,7 @@
 {
-  "base": "https://shoe-incomplete-parade-school.trycloudflare.com",
+  "base": "https://parts-respected-ppc-psychological.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:22:08Z",
+  "updated": "2026-12-06T00:23:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://shoe-incomplete-parade-school.trycloudflare.com"
+      "base": "https://parts-respected-ppc-psychological.trycloudflare.com"
     }
   ]
 }
