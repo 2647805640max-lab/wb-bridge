@@ -1,7 +1,7 @@
 {
-  "base": "https://managed-elected-satisfy-watershed.trycloudflare.com",
+  "base": "https://grip-amy-spam-features.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T08:36:13Z",
+  "updated": "2026-12-06T08:40:15Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://managed-elected-satisfy-watershed.trycloudflare.com"
+      "base": "https://grip-amy-spam-features.trycloudflare.com"
     }
   ]
 }
