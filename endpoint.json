@@ -1,7 +1,7 @@
 {
-  "base": "https://creation-usual-dreams-lucky.trycloudflare.com",
+  "base": "https://plane-exotic-networking-hundreds.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:55:53Z",
+  "updated": "2026-12-06T01:56:43Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://creation-usual-dreams-lucky.trycloudflare.com"
+      "base": "https://plane-exotic-networking-hundreds.trycloudflare.com"
     }
   ]
 }
