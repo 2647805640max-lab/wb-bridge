@@ -1,7 +1,7 @@
 {
-  "base": "https://subsequent-thesis-everyone-partnerships.trycloudflare.com",
+  "base": "https://inputs-applicants-senator-developers.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:49:30Z",
+  "updated": "2026-12-06T01:50:12Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://subsequent-thesis-everyone-partnerships.trycloudflare.com"
+      "base": "https://inputs-applicants-senator-developers.trycloudflare.com"
     }
   ]
 }
