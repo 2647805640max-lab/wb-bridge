@@ -1,7 +1,7 @@
 {
-  "base": "https://regime-comp-distinction-participants.trycloudflare.com",
+  "base": "https://edge-linda-scope-raid.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T21:51:21Z",
+  "updated": "2026-12-06T21:52:06Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://regime-comp-distinction-participants.trycloudflare.com"
+      "base": "https://edge-linda-scope-raid.trycloudflare.com"
     }
   ]
 }
