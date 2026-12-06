@@ -1,7 +1,7 @@
 {
-  "base": "https://leonard-representation-branches-supporters.trycloudflare.com",
+  "base": "https://continuity-binding-bacterial-appointment.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T17:19:55Z",
+  "updated": "2026-12-06T17:20:49Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://leonard-representation-branches-supporters.trycloudflare.com"
+      "base": "https://continuity-binding-bacterial-appointment.trycloudflare.com"
     }
   ]
 }
