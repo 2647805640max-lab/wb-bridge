@@ -1,7 +1,7 @@
 {
-  "base": "https://practical-sox-received-readers.trycloudflare.com",
+  "base": "https://specialists-mud-definition-tend.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T17:32:05Z",
+  "updated": "2026-12-06T17:33:03Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://practical-sox-received-readers.trycloudflare.com"
+      "base": "https://specialists-mud-definition-tend.trycloudflare.com"
     }
   ]
 }
