@@ -1,7 +1,7 @@
 {
-  "base": "https://sms-vitamins-substances-jan.trycloudflare.com",
+  "base": "https://performed-highlight-ways-martin.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:28:48Z",
+  "updated": "2026-12-06T00:29:27Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://sms-vitamins-substances-jan.trycloudflare.com"
+      "base": "https://performed-highlight-ways-martin.trycloudflare.com"
     }
   ]
 }
