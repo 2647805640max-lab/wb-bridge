@@ -1,7 +1,7 @@
 {
-  "base": "https://possess-comments-goal-tuition.trycloudflare.com",
+  "base": "https://removable-automation-possibly-dash.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T17:38:43Z",
+  "updated": "2026-12-06T18:50:29Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://possess-comments-goal-tuition.trycloudflare.com"
+      "base": "https://removable-automation-possibly-dash.trycloudflare.com"
     }
   ]
 }
