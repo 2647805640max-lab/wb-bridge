@@ -1,7 +1,7 @@
 {
-  "base": "https://valve-jul-usual-governmental.trycloudflare.com",
+  "base": "https://restrictions-tutorials-hints-kids.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T13:46:58Z",
+  "updated": "2026-12-06T14:21:43Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://valve-jul-usual-governmental.trycloudflare.com"
+      "base": "https://restrictions-tutorials-hints-kids.trycloudflare.com"
     }
   ]
 }
