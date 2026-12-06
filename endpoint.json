@@ -1,7 +1,7 @@
 {
-  "base": "https://exterior-travel-respond-showing.trycloudflare.com",
+  "base": "https://drink-gtk-tournament-paris.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T05:31:24Z",
+  "updated": "2026-12-06T05:32:04Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://exterior-travel-respond-showing.trycloudflare.com"
+      "base": "https://drink-gtk-tournament-paris.trycloudflare.com"
     }
   ]
 }
