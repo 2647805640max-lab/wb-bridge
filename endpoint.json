@@ -1,7 +1,7 @@
 {
-  "base": "https://scheduling-starter-quiet-ind.trycloudflare.com",
+  "base": "https://organisms-fuzzy-negotiation-leu.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T10:21:34Z",
+  "updated": "2026-12-06T10:22:29Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://scheduling-starter-quiet-ind.trycloudflare.com"
+      "base": "https://organisms-fuzzy-negotiation-leu.trycloudflare.com"
     }
   ]
 }
