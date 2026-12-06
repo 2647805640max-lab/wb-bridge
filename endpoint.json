@@ -1,7 +1,7 @@
 {
-  "base": "https://order-votes-bass-motherboard.trycloudflare.com",
+  "base": "https://liberty-comment-polyphonic-county.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:12:47Z",
+  "updated": "2026-12-06T00:13:27Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://order-votes-bass-motherboard.trycloudflare.com"
+      "base": "https://liberty-comment-polyphonic-county.trycloudflare.com"
     }
   ]
 }
