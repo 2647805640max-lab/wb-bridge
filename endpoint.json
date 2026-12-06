@@ -1,7 +1,7 @@
 {
-  "base": "https://meat-temperature-smith-plant.trycloudflare.com",
+  "base": "https://exhibition-had-wool-swimming.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T13:11:14Z",
+  "updated": "2026-12-06T13:11:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://meat-temperature-smith-plant.trycloudflare.com"
+      "base": "https://exhibition-had-wool-swimming.trycloudflare.com"
     }
   ]
 }
