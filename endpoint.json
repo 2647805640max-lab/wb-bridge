@@ -1,7 +1,7 @@
 {
-  "base": "https://decorative-period-judy-mrs.trycloudflare.com",
+  "base": "https://conscious-overview-cheque-cargo.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T17:15:34Z",
+  "updated": "2026-12-06T17:17:27Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://decorative-period-judy-mrs.trycloudflare.com"
+      "base": "https://conscious-overview-cheque-cargo.trycloudflare.com"
     }
   ]
 }
