@@ -1,7 +1,7 @@
 {
-  "base": "https://editing-exclude-specifies-snowboard.trycloudflare.com",
+  "base": "https://writers-identifies-cell-discharge.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:30:49Z",
+  "updated": "2026-12-06T00:31:29Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://editing-exclude-specifies-snowboard.trycloudflare.com"
+      "base": "https://writers-identifies-cell-discharge.trycloudflare.com"
     }
   ]
 }
