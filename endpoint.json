@@ -1,7 +1,7 @@
 {
-  "base": "https://explore-nav-annotation-compilation.trycloudflare.com",
+  "base": "https://automation-brad-answers-webcams.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T08:44:36Z",
+  "updated": "2026-12-06T08:45:19Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://explore-nav-annotation-compilation.trycloudflare.com"
+      "base": "https://automation-brad-answers-webcams.trycloudflare.com"
     }
   ]
 }
