@@ -1,7 +1,7 @@
 {
-  "base": "https://leg-clinic-sec-battle.trycloudflare.com",
+  "base": "https://prev-buy-jerry-giants.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T03:11:03Z",
+  "updated": "2026-12-06T03:21:31Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://leg-clinic-sec-battle.trycloudflare.com"
+      "base": "https://prev-buy-jerry-giants.trycloudflare.com"
     }
   ]
 }
