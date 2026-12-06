@@ -1,7 +1,7 @@
 {
-  "base": "https://field-hepatitis-connect-cos.trycloudflare.com",
+  "base": "https://grande-nhs-popularity-geo.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T15:57:52Z",
+  "updated": "2026-12-06T17:05:39Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://field-hepatitis-connect-cos.trycloudflare.com"
+      "base": "https://grande-nhs-popularity-geo.trycloudflare.com"
     }
   ]
 }
