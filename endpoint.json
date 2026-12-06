@@ -1,7 +1,7 @@
 {
-  "base": "https://ensemble-rain-diana-escape.trycloudflare.com",
+  "base": "https://chris-drums-cluster-safe.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T15:52:11Z",
+  "updated": "2026-12-06T15:56:13Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://ensemble-rain-diana-escape.trycloudflare.com"
+      "base": "https://chris-drums-cluster-safe.trycloudflare.com"
     }
   ]
 }
