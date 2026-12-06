@@ -1,7 +1,7 @@
 {
-  "base": "https://surfaces-assumptions-score-faculty.trycloudflare.com",
+  "base": "https://grand-beautifully-trustees-vintage.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:23:36Z",
+  "updated": "2026-12-06T23:25:22Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://surfaces-assumptions-score-faculty.trycloudflare.com"
+      "base": "https://grand-beautifully-trustees-vintage.trycloudflare.com"
     }
   ]
 }
