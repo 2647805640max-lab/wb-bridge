@@ -1,7 +1,7 @@
 {
-  "base": "https://eliminate-elementary-slowly-packages.trycloudflare.com",
+  "base": "https://aware-poultry-employment-energy.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T07:55:16Z",
+  "updated": "2026-12-06T08:17:06Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://eliminate-elementary-slowly-packages.trycloudflare.com"
+      "base": "https://aware-poultry-employment-energy.trycloudflare.com"
     }
   ]
 }
