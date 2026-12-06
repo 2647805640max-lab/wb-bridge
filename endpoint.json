@@ -1,7 +1,7 @@
 {
-  "base": "https://putting-grow-gale-lined.trycloudflare.com",
+  "base": "https://discussion-tennessee-tuning-precision.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T18:55:07Z",
+  "updated": "2026-12-06T18:55:51Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://putting-grow-gale-lined.trycloudflare.com"
+      "base": "https://discussion-tennessee-tuning-precision.trycloudflare.com"
     }
   ]
 }
