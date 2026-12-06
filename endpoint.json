@@ -1,7 +1,7 @@
 {
-  "base": "https://canberra-advisor-vampire-supporting.trycloudflare.com",
+  "base": "https://hill-cincinnati-put-necessity.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T22:03:37Z",
+  "updated": "2026-12-06T22:04:22Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://canberra-advisor-vampire-supporting.trycloudflare.com"
+      "base": "https://hill-cincinnati-put-necessity.trycloudflare.com"
     }
   ]
 }
