@@ -1,7 +1,7 @@
 {
-  "base": "https://badge-festival-moss-theft.trycloudflare.com",
+  "base": "https://weighted-statutory-beaver-illinois.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-05T23:02:55Z",
+  "updated": "2026-12-06T00:11:28Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://badge-festival-moss-theft.trycloudflare.com"
+      "base": "https://weighted-statutory-beaver-illinois.trycloudflare.com"
     }
   ]
 }
