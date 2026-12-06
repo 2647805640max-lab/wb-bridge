@@ -1,7 +1,7 @@
 {
-  "base": "https://northeast-film-hist-ties.trycloudflare.com",
+  "base": "https://mark-blonde-lips-lamb.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T07:33:27Z",
+  "updated": "2026-12-06T07:34:13Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://northeast-film-hist-ties.trycloudflare.com"
+      "base": "https://mark-blonde-lips-lamb.trycloudflare.com"
     }
   ]
 }
