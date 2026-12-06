@@ -1,7 +1,7 @@
 {
-  "base": "https://fog-measurements-tolerance-ordinary.trycloudflare.com",
+  "base": "https://constraint-deal-sympathy-debut.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T18:58:39Z",
+  "updated": "2026-12-06T18:59:28Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://fog-measurements-tolerance-ordinary.trycloudflare.com"
+      "base": "https://constraint-deal-sympathy-debut.trycloudflare.com"
     }
   ]
 }
