@@ -1,7 +1,7 @@
 {
-  "base": "https://prev-buy-jerry-giants.trycloudflare.com",
+  "base": "https://carries-council-savannah-coffee.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T03:21:31Z",
+  "updated": "2026-12-06T03:26:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://prev-buy-jerry-giants.trycloudflare.com"
+      "base": "https://carries-council-savannah-coffee.trycloudflare.com"
     }
   ]
 }
