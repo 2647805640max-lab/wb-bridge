@@ -1,7 +1,7 @@
 {
-  "base": "https://mark-blonde-lips-lamb.trycloudflare.com",
+  "base": "https://fall-overview-yrs-converted.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T07:34:13Z",
+  "updated": "2026-12-06T07:34:53Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://mark-blonde-lips-lamb.trycloudflare.com"
+      "base": "https://fall-overview-yrs-converted.trycloudflare.com"
     }
   ]
 }
