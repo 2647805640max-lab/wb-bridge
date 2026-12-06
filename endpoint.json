@@ -1,7 +1,7 @@
 {
-  "base": "https://carries-council-savannah-coffee.trycloudflare.com",
+  "base": "https://fairfield-promotion-quotations-suggestions.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T03:26:11Z",
+  "updated": "2026-12-06T03:26:52Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://carries-council-savannah-coffee.trycloudflare.com"
+      "base": "https://fairfield-promotion-quotations-suggestions.trycloudflare.com"
     }
   ]
 }
