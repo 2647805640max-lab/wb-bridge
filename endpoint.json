@@ -1,7 +1,7 @@
 {
-  "base": "https://urban-printing-staying-swimming.trycloudflare.com",
+  "base": "https://sms-vitamins-substances-jan.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:27:44Z",
+  "updated": "2026-12-06T00:28:48Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://urban-printing-staying-swimming.trycloudflare.com"
+      "base": "https://sms-vitamins-substances-jan.trycloudflare.com"
     }
   ]
 }
