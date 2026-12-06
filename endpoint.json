@@ -1,7 +1,7 @@
 {
-  "base": "https://displays-dining-exp-associations.trycloudflare.com",
+  "base": "https://atmospheric-trainer-noted-command.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:45:35Z",
+  "updated": "2026-12-06T01:46:21Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://displays-dining-exp-associations.trycloudflare.com"
+      "base": "https://atmospheric-trainer-noted-command.trycloudflare.com"
     }
   ]
 }
