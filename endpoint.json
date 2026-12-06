@@ -1,7 +1,7 @@
 {
-  "base": "https://hampton-professional-quarter-wool.trycloudflare.com",
+  "base": "https://wanted-wellington-vendors-frequencies.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:29:27Z",
+  "updated": "2026-12-06T23:30:22Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://hampton-professional-quarter-wool.trycloudflare.com"
+      "base": "https://wanted-wellington-vendors-frequencies.trycloudflare.com"
     }
   ]
 }
