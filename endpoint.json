@@ -1,7 +1,7 @@
 {
-  "base": "https://dad-restored-walking-ted.trycloudflare.com",
+  "base": "https://rick-wallpapers-samuel-framework.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T10:25:56Z",
+  "updated": "2026-12-06T10:26:58Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://dad-restored-walking-ted.trycloudflare.com"
+      "base": "https://rick-wallpapers-samuel-framework.trycloudflare.com"
     }
   ]
 }
