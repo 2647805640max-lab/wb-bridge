@@ -1,7 +1,7 @@
 {
-  "base": "https://priorities-cabinet-arabic-rear.trycloudflare.com",
+  "base": "https://done-roles-size-especially.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:18:52Z",
+  "updated": "2026-12-06T00:19:41Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://priorities-cabinet-arabic-rear.trycloudflare.com"
+      "base": "https://done-roles-size-especially.trycloudflare.com"
     }
   ]
 }
