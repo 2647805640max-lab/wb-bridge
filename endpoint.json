@@ -1,7 +1,7 @@
 {
-  "base": "https://cow-restored-volunteer-dans.trycloudflare.com",
+  "base": "https://candles-begins-constant-postcards.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T19:05:43Z",
+  "updated": "2026-12-06T19:06:57Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://cow-restored-volunteer-dans.trycloudflare.com"
+      "base": "https://candles-begins-constant-postcards.trycloudflare.com"
     }
   ]
 }
