@@ -1,7 +1,7 @@
 {
-  "base": "https://hill-cincinnati-put-necessity.trycloudflare.com",
+  "base": "https://similarly-pike-soul-pursuant.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T22:04:22Z",
+  "updated": "2026-12-06T22:05:18Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://hill-cincinnati-put-necessity.trycloudflare.com"
+      "base": "https://similarly-pike-soul-pursuant.trycloudflare.com"
     }
   ]
 }
