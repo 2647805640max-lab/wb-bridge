@@ -1,7 +1,7 @@
 {
-  "base": "https://contemporary-warrant-retrieval-dryer.trycloudflare.com",
+  "base": "https://len-thou-sky-parameters.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T22:06:07Z",
+  "updated": "2026-12-06T22:06:56Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://contemporary-warrant-retrieval-dryer.trycloudflare.com"
+      "base": "https://len-thou-sky-parameters.trycloudflare.com"
     }
   ]
 }
