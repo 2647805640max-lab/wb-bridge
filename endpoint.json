@@ -1,7 +1,7 @@
 {
-  "base": "https://according-semester-narrative-standings.trycloudflare.com",
+  "base": "https://coalition-antivirus-pays-please.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T15:08:24Z",
+  "updated": "2026-12-06T15:30:12Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://according-semester-narrative-standings.trycloudflare.com"
+      "base": "https://coalition-antivirus-pays-please.trycloudflare.com"
     }
   ]
 }
