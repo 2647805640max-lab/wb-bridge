@@ -1,7 +1,7 @@
 {
-  "base": "https://drink-gtk-tournament-paris.trycloudflare.com",
+  "base": "https://inkjet-computed-points-ver.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T05:32:04Z",
+  "updated": "2026-12-06T05:32:44Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://drink-gtk-tournament-paris.trycloudflare.com"
+      "base": "https://inkjet-computed-points-ver.trycloudflare.com"
     }
   ]
 }
