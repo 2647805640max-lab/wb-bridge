@@ -1,7 +1,7 @@
 {
-  "base": "https://restrictions-tutorials-hints-kids.trycloudflare.com",
+  "base": "https://upcoming-lat-eating-aspect.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T14:21:43Z",
+  "updated": "2026-12-06T14:23:14Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://restrictions-tutorials-hints-kids.trycloudflare.com"
+      "base": "https://upcoming-lat-eating-aspect.trycloudflare.com"
     }
   ]
 }
