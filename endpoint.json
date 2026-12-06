@@ -1,7 +1,7 @@
 {
-  "base": "https://mention-casual-create-mustang.trycloudflare.com",
+  "base": "https://donate-hottest-accepted-feb.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T10:31:04Z",
+  "updated": "2026-12-06T10:42:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://mention-casual-create-mustang.trycloudflare.com"
+      "base": "https://donate-hottest-accepted-feb.trycloudflare.com"
     }
   ]
 }
