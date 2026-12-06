@@ -1,7 +1,7 @@
 {
-  "base": "https://mails-grab-millennium-gamma.trycloudflare.com",
+  "base": "https://novelty-institute-stayed-inn.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T05:03:57Z",
+  "updated": "2026-12-06T05:04:48Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://mails-grab-millennium-gamma.trycloudflare.com"
+      "base": "https://novelty-institute-stayed-inn.trycloudflare.com"
     }
   ]
 }
