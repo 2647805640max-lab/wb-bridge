@@ -1,7 +1,7 @@
 {
-  "base": "https://upgrading-observer-cio-particular.trycloudflare.com",
+  "base": "https://register-eliminate-clusters-ken.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T15:32:04Z",
+  "updated": "2026-12-06T15:33:07Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://upgrading-observer-cio-particular.trycloudflare.com"
+      "base": "https://register-eliminate-clusters-ken.trycloudflare.com"
     }
   ]
 }
