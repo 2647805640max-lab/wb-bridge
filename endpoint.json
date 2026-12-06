@@ -1,7 +1,7 @@
 {
-  "base": "https://similarly-pike-soul-pursuant.trycloudflare.com",
+  "base": "https://contemporary-warrant-retrieval-dryer.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T22:05:18Z",
+  "updated": "2026-12-06T22:06:07Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://similarly-pike-soul-pursuant.trycloudflare.com"
+      "base": "https://contemporary-warrant-retrieval-dryer.trycloudflare.com"
     }
   ]
 }
