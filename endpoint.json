@@ -1,7 +1,7 @@
 {
-  "base": "https://loved-framework-willing-poet.trycloudflare.com",
+  "base": "https://deserve-caribbean-aspects-collectibles.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T07:17:54Z",
+  "updated": "2026-12-06T07:18:50Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://loved-framework-willing-poet.trycloudflare.com"
+      "base": "https://deserve-caribbean-aspects-collectibles.trycloudflare.com"
     }
   ]
 }
