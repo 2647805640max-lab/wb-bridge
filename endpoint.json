@@ -1,7 +1,7 @@
 {
-  "base": "https://charges-marina-prepare-latina.trycloudflare.com",
+  "base": "https://origins-same-bizrate-sole.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T19:11:10Z",
+  "updated": "2026-12-06T19:11:58Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://charges-marina-prepare-latina.trycloudflare.com"
+      "base": "https://origins-same-bizrate-sole.trycloudflare.com"
     }
   ]
 }
