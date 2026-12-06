@@ -1,7 +1,7 @@
 {
-  "base": "https://automation-brad-answers-webcams.trycloudflare.com",
+  "base": "https://race-salary-pair-resulting.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T08:45:19Z",
+  "updated": "2026-12-06T08:46:03Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://automation-brad-answers-webcams.trycloudflare.com"
+      "base": "https://race-salary-pair-resulting.trycloudflare.com"
     }
   ]
 }
