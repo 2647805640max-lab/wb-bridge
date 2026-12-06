@@ -1,7 +1,7 @@
 {
-  "base": "https://photo-hugo-nation-indicates.trycloudflare.com",
+  "base": "https://null-peers-legs-wilson.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:25:21Z",
+  "updated": "2026-12-06T00:26:00Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://photo-hugo-nation-indicates.trycloudflare.com"
+      "base": "https://null-peers-legs-wilson.trycloudflare.com"
     }
   ]
 }
