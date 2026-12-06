@@ -1,7 +1,7 @@
 {
-  "base": "https://kurt-personalized-reaching-vocal.trycloudflare.com",
+  "base": "https://organization-pts-plastics-advisory.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:52:54Z",
+  "updated": "2026-12-06T01:53:38Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://kurt-personalized-reaching-vocal.trycloudflare.com"
+      "base": "https://organization-pts-plastics-advisory.trycloudflare.com"
     }
   ]
 }
