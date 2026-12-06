@@ -1,7 +1,7 @@
 {
-  "base": "https://unlikely-msg-before-standard.trycloudflare.com",
+  "base": "https://kent-church-equation-singer.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T12:33:03Z",
+  "updated": "2026-12-06T12:43:26Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://unlikely-msg-before-standard.trycloudflare.com"
+      "base": "https://kent-church-equation-singer.trycloudflare.com"
     }
   ]
 }
