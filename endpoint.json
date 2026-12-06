@@ -1,7 +1,7 @@
 {
-  "base": "https://replaced-sociology-basically-ultra.trycloudflare.com",
+  "base": "https://finest-white-cfr-parties.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T01:54:34Z",
+  "updated": "2026-12-06T01:55:14Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://replaced-sociology-basically-ultra.trycloudflare.com"
+      "base": "https://finest-white-cfr-parties.trycloudflare.com"
     }
   ]
 }
