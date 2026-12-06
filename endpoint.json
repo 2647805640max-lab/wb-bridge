@@ -1,7 +1,7 @@
 {
-  "base": "https://complimentary-gadgets-laundry-civil.trycloudflare.com",
+  "base": "https://tucson-jones-newly-visitors.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:16:55Z",
+  "updated": "2026-12-06T00:17:34Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://complimentary-gadgets-laundry-civil.trycloudflare.com"
+      "base": "https://tucson-jones-newly-visitors.trycloudflare.com"
     }
   ]
 }
