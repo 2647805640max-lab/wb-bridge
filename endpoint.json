@@ -1,7 +1,7 @@
 {
-  "base": "https://shipped-outlet-anaheim-requires.trycloudflare.com",
+  "base": "https://complimentary-gadgets-laundry-civil.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:15:44Z",
+  "updated": "2026-12-06T00:16:55Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://shipped-outlet-anaheim-requires.trycloudflare.com"
+      "base": "https://complimentary-gadgets-laundry-civil.trycloudflare.com"
     }
   ]
 }
