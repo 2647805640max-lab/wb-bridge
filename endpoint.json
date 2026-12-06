@@ -1,7 +1,7 @@
 {
-  "base": "https://comprehensive-cotton-need-easter.trycloudflare.com",
+  "base": "https://according-semester-narrative-standings.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T15:06:36Z",
+  "updated": "2026-12-06T15:08:24Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://comprehensive-cotton-need-easter.trycloudflare.com"
+      "base": "https://according-semester-narrative-standings.trycloudflare.com"
     }
   ]
 }
