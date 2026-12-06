@@ -1,7 +1,7 @@
 {
-  "base": "https://asian-challenges-plasma-acne.trycloudflare.com",
+  "base": "https://sauce-bubble-congressional-commissions.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:27:00Z",
+  "updated": "2026-12-06T23:27:48Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://asian-challenges-plasma-acne.trycloudflare.com"
+      "base": "https://sauce-bubble-congressional-commissions.trycloudflare.com"
     }
   ]
 }
