@@ -1,7 +1,7 @@
 {
-  "base": "https://edge-linda-scope-raid.trycloudflare.com",
+  "base": "https://pads-latest-daisy-mate.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T21:52:06Z",
+  "updated": "2026-12-06T21:52:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://edge-linda-scope-raid.trycloudflare.com"
+      "base": "https://pads-latest-daisy-mate.trycloudflare.com"
     }
   ]
 }
