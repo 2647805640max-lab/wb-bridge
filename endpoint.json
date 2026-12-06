@@ -1,7 +1,7 @@
 {
-  "base": "https://liberty-comment-polyphonic-county.trycloudflare.com",
+  "base": "https://habits-sydney-antibody-tower.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T00:13:27Z",
+  "updated": "2026-12-06T00:15:06Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://liberty-comment-polyphonic-county.trycloudflare.com"
+      "base": "https://habits-sydney-antibody-tower.trycloudflare.com"
     }
   ]
 }
