@@ -1,7 +1,7 @@
 {
-  "base": "https://earthquake-ministers-interactive-juan.trycloudflare.com",
+  "base": "https://managed-elected-satisfy-watershed.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T08:35:30Z",
+  "updated": "2026-12-06T08:36:13Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://earthquake-ministers-interactive-juan.trycloudflare.com"
+      "base": "https://managed-elected-satisfy-watershed.trycloudflare.com"
     }
   ]
 }
