@@ -1,7 +1,7 @@
 {
-  "base": "https://midwest-obtaining-puzzles-proc.trycloudflare.com",
+  "base": "https://dad-restored-walking-ted.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T10:24:35Z",
+  "updated": "2026-12-06T10:25:56Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://midwest-obtaining-puzzles-proc.trycloudflare.com"
+      "base": "https://dad-restored-walking-ted.trycloudflare.com"
     }
   ]
 }
