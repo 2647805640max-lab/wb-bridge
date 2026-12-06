@@ -1,7 +1,7 @@
 {
-  "base": "https://paperbacks-jones-com-teeth.trycloudflare.com",
+  "base": "https://models-preston-ecommerce-newly.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T18:51:20Z",
+  "updated": "2026-12-06T18:52:03Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://paperbacks-jones-com-teeth.trycloudflare.com"
+      "base": "https://models-preston-ecommerce-newly.trycloudflare.com"
     }
   ]
 }
