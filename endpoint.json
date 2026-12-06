@@ -1,7 +1,7 @@
 {
-  "base": "https://upcoming-lat-eating-aspect.trycloudflare.com",
+  "base": "https://emerald-cameron-experienced-nature.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T14:23:14Z",
+  "updated": "2026-12-06T14:23:54Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://upcoming-lat-eating-aspect.trycloudflare.com"
+      "base": "https://emerald-cameron-experienced-nature.trycloudflare.com"
     }
   ]
 }
