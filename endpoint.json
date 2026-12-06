@@ -1,7 +1,7 @@
 {
-  "base": "https://reliability-fall-revenues-counting.trycloudflare.com",
+  "base": "https://expanded-paragraphs-amongst-strong.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T05:17:20Z",
+  "updated": "2026-12-06T05:21:22Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://reliability-fall-revenues-counting.trycloudflare.com"
+      "base": "https://expanded-paragraphs-amongst-strong.trycloudflare.com"
     }
   ]
 }
