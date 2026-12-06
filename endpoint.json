@@ -1,7 +1,7 @@
 {
-  "base": "https://styles-technological-harvard-parameter.trycloudflare.com",
+  "base": "https://javascript-stretch-descending-conclusion.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:31:12Z",
+  "updated": "2026-12-06T23:31:59Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://styles-technological-harvard-parameter.trycloudflare.com"
+      "base": "https://javascript-stretch-descending-conclusion.trycloudflare.com"
     }
   ]
 }
