@@ -1,7 +1,7 @@
 {
-  "base": "https://belt-overcome-abs-grams.trycloudflare.com",
+  "base": "https://peterson-loops-sacramento-danny.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:38:19Z",
+  "updated": "2026-12-06T23:39:01Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://belt-overcome-abs-grams.trycloudflare.com"
+      "base": "https://peterson-loops-sacramento-danny.trycloudflare.com"
     }
   ]
 }
