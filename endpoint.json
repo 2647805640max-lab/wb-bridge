@@ -1,7 +1,7 @@
 {
-  "base": "https://moving-ted-flooring-fires.trycloudflare.com",
+  "base": "https://surfaces-assumptions-score-faculty.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T23:22:49Z",
+  "updated": "2026-12-06T23:23:36Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://moving-ted-flooring-fires.trycloudflare.com"
+      "base": "https://surfaces-assumptions-score-faculty.trycloudflare.com"
     }
   ]
 }
