@@ -1,7 +1,7 @@
 {
-  "base": "https://manitoba-tickets-practitioner-shoe.trycloudflare.com",
+  "base": "https://literally-smith-snake-samba.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T14:56:54Z",
+  "updated": "2026-12-06T15:03:50Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://manitoba-tickets-practitioner-shoe.trycloudflare.com"
+      "base": "https://literally-smith-snake-samba.trycloudflare.com"
     }
   ]
 }
