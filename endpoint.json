@@ -1,7 +1,7 @@
 {
-  "base": "https://anna-ladder-productivity-inspection.trycloudflare.com",
+  "base": "https://anything-objective-virtually-tricks.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T14:24:46Z",
+  "updated": "2026-12-06T14:25:26Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://anna-ladder-productivity-inspection.trycloudflare.com"
+      "base": "https://anything-objective-virtually-tricks.trycloudflare.com"
     }
   ]
 }
