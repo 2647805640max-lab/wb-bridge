@@ -1,7 +1,7 @@
 {
-  "base": "https://patch-maximum-nevertheless-breath.trycloudflare.com",
+  "base": "https://exterior-travel-respond-showing.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-06T05:27:02Z",
+  "updated": "2026-12-06T05:31:24Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://patch-maximum-nevertheless-breath.trycloudflare.com"
+      "base": "https://exterior-travel-respond-showing.trycloudflare.com"
     }
   ]
 }
