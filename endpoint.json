@@ -1,7 +1,7 @@
 {
-  "base": "https://facing-luck-vinyl-procurement.trycloudflare.com",
+  "base": "https://entry-blogging-sunny-lbs.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T07:32:06Z",
+  "updated": "2026-12-07T07:32:49Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://facing-luck-vinyl-procurement.trycloudflare.com"
+      "base": "https://entry-blogging-sunny-lbs.trycloudflare.com"
     }
   ]
 }
