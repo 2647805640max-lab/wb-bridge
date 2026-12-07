@@ -1,7 +1,7 @@
 {
-  "base": "https://teenage-reverse-sao-configuring.trycloudflare.com",
+  "base": "https://authorization-newspaper-urge-favorites.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T09:19:09Z",
+  "updated": "2026-12-07T09:29:31Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://teenage-reverse-sao-configuring.trycloudflare.com"
+      "base": "https://authorization-newspaper-urge-favorites.trycloudflare.com"
     }
   ]
 }
