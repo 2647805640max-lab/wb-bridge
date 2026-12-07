@@ -1,7 +1,7 @@
 {
-  "base": "https://conditioning-courier-rouge-notifications.trycloudflare.com",
+  "base": "https://excitement-latest-embassy-flowers.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T05:32:50Z",
+  "updated": "2026-12-07T05:36:52Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://conditioning-courier-rouge-notifications.trycloudflare.com"
+      "base": "https://excitement-latest-embassy-flowers.trycloudflare.com"
     }
   ]
 }
