@@ -1,7 +1,7 @@
 {
-  "base": "https://collar-therapist-transformation-tech.trycloudflare.com",
+  "base": "https://stewart-demonstrate-basketball-runs.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T07:09:12Z",
+  "updated": "2026-12-07T07:09:57Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://collar-therapist-transformation-tech.trycloudflare.com"
+      "base": "https://stewart-demonstrate-basketball-runs.trycloudflare.com"
     }
   ]
 }
