@@ -1,7 +1,7 @@
 {
-  "base": "https://study-entertaining-summer-tickets.trycloudflare.com",
+  "base": "https://widely-ons-guides-authorization.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T17:20:47Z",
+  "updated": "2026-12-07T17:22:36Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://study-entertaining-summer-tickets.trycloudflare.com"
+      "base": "https://widely-ons-guides-authorization.trycloudflare.com"
     }
   ]
 }
