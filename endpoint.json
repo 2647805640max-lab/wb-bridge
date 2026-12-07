@@ -1,7 +1,7 @@
 {
   "base": "https://104.223.115.5.sslip.io:8443",
   "model": "qwen36",
-  "updated": "2026-12-07T17:31:12Z",
+  "updated": "2026-12-07T17:32:47Z",
   "candidates": [
     {
       "name": "tls",
