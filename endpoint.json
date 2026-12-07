@@ -1,7 +1,7 @@
 {
-  "base": "https://authorization-newspaper-urge-favorites.trycloudflare.com",
+  "base": "https://brown-heading-que-chicago.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T09:29:31Z",
+  "updated": "2026-12-07T09:30:12Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://authorization-newspaper-urge-favorites.trycloudflare.com"
+      "base": "https://brown-heading-que-chicago.trycloudflare.com"
     }
   ]
 }
