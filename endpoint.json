@@ -1,7 +1,7 @@
 {
-  "base": "https://stars-idol-solid-monica.trycloudflare.com",
+  "base": "https://drugs-works-era-beverly.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T04:00:44Z",
+  "updated": "2026-12-07T04:01:25Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://stars-idol-solid-monica.trycloudflare.com"
+      "base": "https://drugs-works-era-beverly.trycloudflare.com"
     }
   ]
 }
