@@ -1,7 +1,7 @@
 {
-  "base": "https://heard-termination-juan-oct.trycloudflare.com",
+  "base": "https://wellington-gotten-usb-catch.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T10:35:52Z",
+  "updated": "2026-12-07T10:57:49Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://heard-termination-juan-oct.trycloudflare.com"
+      "base": "https://wellington-gotten-usb-catch.trycloudflare.com"
     }
   ]
 }
