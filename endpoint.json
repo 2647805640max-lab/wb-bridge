@@ -1,7 +1,7 @@
 {
-  "base": "https://enrollment-use-plenty-whole.trycloudflare.com",
+  "base": "https://equal-planners-newman-deposits.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T07:15:14Z",
+  "updated": "2026-12-07T07:25:40Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://enrollment-use-plenty-whole.trycloudflare.com"
+      "base": "https://equal-planners-newman-deposits.trycloudflare.com"
     }
   ]
 }
