@@ -1,15 +1,15 @@
 {
-  "base": "https://sixth-buried-myrtle-underwear.trycloudflare.com",
+  "base": "https://104.223.115.5.sslip.io:8443",
   "model": "qwen36",
-  "updated": "2026-12-07T17:30:03Z",
+  "updated": "2026-12-07T17:31:12Z",
   "candidates": [
+    {
+      "name": "tls",
+      "base": "https://104.223.115.5.sslip.io:8443"
+    },
     {
       "name": "tailscale",
       "base": "http://100.84.119.1:8210"
-    },
-    {
-      "name": "tunnel",
-      "base": "https://sixth-buried-myrtle-underwear.trycloudflare.com"
     }
   ]
 }
