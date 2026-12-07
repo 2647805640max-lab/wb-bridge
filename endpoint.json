@@ -1,7 +1,7 @@
 {
-  "base": "https://woods-borough-configure-initiatives.trycloudflare.com",
+  "base": "https://journals-consisting-specs-gsm.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T09:17:37Z",
+  "updated": "2026-12-07T09:18:19Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://woods-borough-configure-initiatives.trycloudflare.com"
+      "base": "https://journals-consisting-specs-gsm.trycloudflare.com"
     }
   ]
 }
