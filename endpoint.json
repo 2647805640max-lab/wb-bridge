@@ -1,7 +1,7 @@
 {
-  "base": "https://pure-adjusted-until-forecasts.trycloudflare.com",
+  "base": "https://enclosure-termination-faced-indianapolis.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T05:43:08Z",
+  "updated": "2026-12-07T05:43:50Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://pure-adjusted-until-forecasts.trycloudflare.com"
+      "base": "https://enclosure-termination-faced-indianapolis.trycloudflare.com"
     }
   ]
 }
