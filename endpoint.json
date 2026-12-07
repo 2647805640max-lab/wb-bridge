@@ -1,7 +1,7 @@
 {
-  "base": "https://ancient-market-brian-flash.trycloudflare.com",
+  "base": "https://stars-idol-solid-monica.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T03:59:51Z",
+  "updated": "2026-12-07T04:00:44Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://ancient-market-brian-flash.trycloudflare.com"
+      "base": "https://stars-idol-solid-monica.trycloudflare.com"
     }
   ]
 }
