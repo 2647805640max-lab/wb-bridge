@@ -1,7 +1,7 @@
 {
-  "base": "https://definitely-significance-cst-played.trycloudflare.com",
+  "base": "https://cool-catalyst-congratulations-joshua.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T07:07:44Z",
+  "updated": "2026-12-07T07:08:28Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://definitely-significance-cst-played.trycloudflare.com"
+      "base": "https://cool-catalyst-congratulations-joshua.trycloudflare.com"
     }
   ]
 }
