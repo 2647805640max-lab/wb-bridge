@@ -1,7 +1,7 @@
 {
-  "base": "https://matrix-airfare-watson-backup.trycloudflare.com",
+  "base": "https://purse-chris-exhibitions-cached.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T04:11:38Z",
+  "updated": "2026-12-07T05:07:28Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://matrix-airfare-watson-backup.trycloudflare.com"
+      "base": "https://purse-chris-exhibitions-cached.trycloudflare.com"
     }
   ]
 }
