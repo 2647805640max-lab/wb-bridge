@@ -1,7 +1,7 @@
 {
-  "base": "https://wellington-gotten-usb-catch.trycloudflare.com",
+  "base": "https://alien-ship-excluding-controls.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T10:57:49Z",
+  "updated": "2026-12-07T11:09:42Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://wellington-gotten-usb-catch.trycloudflare.com"
+      "base": "https://alien-ship-excluding-controls.trycloudflare.com"
     }
   ]
 }
