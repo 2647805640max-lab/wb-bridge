@@ -1,7 +1,7 @@
 {
-  "base": "https://participate-collins-mailto-handed.trycloudflare.com",
+  "base": "https://saturn-depth-realized-agenda.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T12:52:38Z",
+  "updated": "2026-12-07T13:14:33Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://participate-collins-mailto-handed.trycloudflare.com"
+      "base": "https://saturn-depth-realized-agenda.trycloudflare.com"
     }
   ]
 }
