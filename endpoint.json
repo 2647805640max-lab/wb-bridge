@@ -1,7 +1,7 @@
 {
-  "base": "https://raw-hewlett-tune-relief.trycloudflare.com",
+  "base": "https://enrollment-use-plenty-whole.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T07:11:01Z",
+  "updated": "2026-12-07T07:15:14Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://raw-hewlett-tune-relief.trycloudflare.com"
+      "base": "https://enrollment-use-plenty-whole.trycloudflare.com"
     }
   ]
 }
