@@ -1,7 +1,7 @@
 {
-  "base": "https://promise-mattress-computing-arm.trycloudflare.com",
+  "base": "https://ours-reading-ships-conversion.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T00:56:53Z",
+  "updated": "2026-12-07T00:57:39Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://promise-mattress-computing-arm.trycloudflare.com"
+      "base": "https://ours-reading-ships-conversion.trycloudflare.com"
     }
   ]
 }
