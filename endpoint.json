@@ -1,7 +1,7 @@
 {
-  "base": "https://sitemap-prescribed-enclosure-emma.trycloudflare.com",
+  "base": "https://employ-wonder-reflect-claimed.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T09:00:12Z",
+  "updated": "2026-12-07T09:01:04Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://sitemap-prescribed-enclosure-emma.trycloudflare.com"
+      "base": "https://employ-wonder-reflect-claimed.trycloudflare.com"
     }
   ]
 }
