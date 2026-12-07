@@ -1,7 +1,7 @@
 {
-  "base": "https://animal-host-restrictions-pharmacies.trycloudflare.com",
+  "base": "https://woods-borough-configure-initiatives.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T09:13:29Z",
+  "updated": "2026-12-07T09:17:37Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://animal-host-restrictions-pharmacies.trycloudflare.com"
+      "base": "https://woods-borough-configure-initiatives.trycloudflare.com"
     }
   ]
 }
