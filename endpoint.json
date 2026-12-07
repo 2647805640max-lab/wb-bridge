@@ -1,7 +1,7 @@
 {
-  "base": "https://cool-catalyst-congratulations-joshua.trycloudflare.com",
+  "base": "https://collar-therapist-transformation-tech.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T07:08:28Z",
+  "updated": "2026-12-07T07:09:12Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://cool-catalyst-congratulations-joshua.trycloudflare.com"
+      "base": "https://collar-therapist-transformation-tech.trycloudflare.com"
     }
   ]
 }
