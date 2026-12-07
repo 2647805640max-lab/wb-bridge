@@ -1,7 +1,7 @@
 {
-  "base": "https://ntsc-production-picks-honors.trycloudflare.com",
+  "base": "https://celebrate-thy-enrolled-cause.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T10:03:35Z",
+  "updated": "2026-12-07T10:25:25Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://ntsc-production-picks-honors.trycloudflare.com"
+      "base": "https://celebrate-thy-enrolled-cause.trycloudflare.com"
     }
   ]
 }
