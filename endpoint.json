@@ -1,7 +1,7 @@
 {
-  "base": "https://entry-blogging-sunny-lbs.trycloudflare.com",
+  "base": "https://victory-thunder-gotta-prisoners.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T07:32:49Z",
+  "updated": "2026-12-07T07:43:11Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://entry-blogging-sunny-lbs.trycloudflare.com"
+      "base": "https://victory-thunder-gotta-prisoners.trycloudflare.com"
     }
   ]
 }
