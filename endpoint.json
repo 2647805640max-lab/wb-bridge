@@ -1,7 +1,7 @@
 {
-  "base": "https://repository-pulse-slope-flights.trycloudflare.com",
+  "base": "https://ancient-market-brian-flash.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T03:58:58Z",
+  "updated": "2026-12-07T03:59:51Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://repository-pulse-slope-flights.trycloudflare.com"
+      "base": "https://ancient-market-brian-flash.trycloudflare.com"
     }
   ]
 }
