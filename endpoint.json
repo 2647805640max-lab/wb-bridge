@@ -1,7 +1,7 @@
 {
-  "base": "https://provinces-prospects-saw-flag.trycloudflare.com",
+  "base": "https://conversation-cashiers-therapy-envelope.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T09:47:46Z",
+  "updated": "2026-12-07T09:51:49Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://provinces-prospects-saw-flag.trycloudflare.com"
+      "base": "https://conversation-cashiers-therapy-envelope.trycloudflare.com"
     }
   ]
 }
