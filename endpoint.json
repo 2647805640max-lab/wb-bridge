@@ -1,7 +1,7 @@
 {
-  "base": "https://simultaneously-ambien-obtain-calculation.trycloudflare.com",
+  "base": "https://pure-adjusted-until-forecasts.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T05:37:32Z",
+  "updated": "2026-12-07T05:43:08Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://simultaneously-ambien-obtain-calculation.trycloudflare.com"
+      "base": "https://pure-adjusted-until-forecasts.trycloudflare.com"
     }
   ]
 }
