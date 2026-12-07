@@ -1,7 +1,7 @@
 {
-  "base": "https://journals-consisting-specs-gsm.trycloudflare.com",
+  "base": "https://teenage-reverse-sao-configuring.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T09:18:19Z",
+  "updated": "2026-12-07T09:19:09Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://journals-consisting-specs-gsm.trycloudflare.com"
+      "base": "https://teenage-reverse-sao-configuring.trycloudflare.com"
     }
   ]
 }
