@@ -1,7 +1,7 @@
 {
-  "base": "https://observed-gender-patches-human.trycloudflare.com",
+  "base": "https://fibre-warrant-worship-migration.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T01:03:17Z",
+  "updated": "2026-12-07T01:52:00Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://observed-gender-patches-human.trycloudflare.com"
+      "base": "https://fibre-warrant-worship-migration.trycloudflare.com"
     }
   ]
 }
