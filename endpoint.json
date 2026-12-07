@@ -1,7 +1,7 @@
 {
-  "base": "https://victory-thunder-gotta-prisoners.trycloudflare.com",
+  "base": "https://hip-bite-connector-assignment.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T07:43:11Z",
+  "updated": "2026-12-07T08:16:25Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://victory-thunder-gotta-prisoners.trycloudflare.com"
+      "base": "https://hip-bite-connector-assignment.trycloudflare.com"
     }
   ]
 }
