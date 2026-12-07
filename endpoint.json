@@ -1,7 +1,7 @@
 {
-  "base": "https://road-three-drinking-eyes.trycloudflare.com",
+  "base": "https://votes-listing-valium-forms.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T03:50:17Z",
+  "updated": "2026-12-07T03:51:20Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://road-three-drinking-eyes.trycloudflare.com"
+      "base": "https://votes-listing-valium-forms.trycloudflare.com"
     }
   ]
 }
