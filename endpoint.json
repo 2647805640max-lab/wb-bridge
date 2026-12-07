@@ -1,7 +1,7 @@
 {
-  "base": "https://drugs-works-era-beverly.trycloudflare.com",
+  "base": "https://apartments-fairly-locations-featured.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T04:01:25Z",
+  "updated": "2026-12-07T04:05:27Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://drugs-works-era-beverly.trycloudflare.com"
+      "base": "https://apartments-fairly-locations-featured.trycloudflare.com"
     }
   ]
 }
