@@ -1,7 +1,7 @@
 {
-  "base": "https://stewart-demonstrate-basketball-runs.trycloudflare.com",
+  "base": "https://raw-hewlett-tune-relief.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T07:09:57Z",
+  "updated": "2026-12-07T07:11:01Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://stewart-demonstrate-basketball-runs.trycloudflare.com"
+      "base": "https://raw-hewlett-tune-relief.trycloudflare.com"
     }
   ]
 }
