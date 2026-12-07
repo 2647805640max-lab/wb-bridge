@@ -1,7 +1,7 @@
 {
-  "base": "https://alien-ship-excluding-controls.trycloudflare.com",
+  "base": "https://terrace-movies-oxygen-retirement.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T11:09:42Z",
+  "updated": "2026-12-07T12:17:49Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://alien-ship-excluding-controls.trycloudflare.com"
+      "base": "https://terrace-movies-oxygen-retirement.trycloudflare.com"
     }
   ]
 }
