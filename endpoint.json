@@ -1,7 +1,7 @@
 {
-  "base": "https://clarity-joint-assistant-tion.trycloudflare.com",
+  "base": "https://focuses-pros-rachel-gets.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T13:51:58Z",
+  "updated": "2026-12-07T17:13:55Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://clarity-joint-assistant-tion.trycloudflare.com"
+      "base": "https://focuses-pros-rachel-gets.trycloudflare.com"
     }
   ]
 }
