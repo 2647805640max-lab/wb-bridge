@@ -1,7 +1,7 @@
 {
-  "base": "https://equal-planners-newman-deposits.trycloudflare.com",
+  "base": "https://exp-contributions-sheer-humanity.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T07:25:40Z",
+  "updated": "2026-12-07T07:26:39Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://equal-planners-newman-deposits.trycloudflare.com"
+      "base": "https://exp-contributions-sheer-humanity.trycloudflare.com"
     }
   ]
 }
