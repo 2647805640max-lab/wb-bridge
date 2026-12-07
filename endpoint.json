@@ -1,7 +1,7 @@
 {
-  "base": "https://recommendation-ferry-mountain-responsibility.trycloudflare.com",
+  "base": "https://definitely-significance-cst-played.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T05:49:18Z",
+  "updated": "2026-12-07T07:07:44Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://recommendation-ferry-mountain-responsibility.trycloudflare.com"
+      "base": "https://definitely-significance-cst-played.trycloudflare.com"
     }
   ]
 }
