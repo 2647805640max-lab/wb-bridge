@@ -1,7 +1,7 @@
 {
-  "base": "https://notify-vat-recognition-wool.trycloudflare.com",
+  "base": "https://periodically-ballet-beside-fires.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T09:32:01Z",
+  "updated": "2026-12-07T09:36:03Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://notify-vat-recognition-wool.trycloudflare.com"
+      "base": "https://periodically-ballet-beside-fires.trycloudflare.com"
     }
   ]
 }
