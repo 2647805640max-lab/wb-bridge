@@ -1,7 +1,7 @@
 {
-  "base": "https://ours-reading-ships-conversion.trycloudflare.com",
+  "base": "https://visibility-opera-concerns-for.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T00:57:39Z",
+  "updated": "2026-12-07T00:59:17Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://ours-reading-ships-conversion.trycloudflare.com"
+      "base": "https://visibility-opera-concerns-for.trycloudflare.com"
     }
   ]
 }
