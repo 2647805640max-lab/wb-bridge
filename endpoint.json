@@ -1,7 +1,7 @@
 {
-  "base": "https://singer-folks-char-houston.trycloudflare.com",
+  "base": "https://accessory-mentor-cannon-wales.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T17:24:30Z",
+  "updated": "2026-12-07T17:26:21Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://singer-folks-char-houston.trycloudflare.com"
+      "base": "https://accessory-mentor-cannon-wales.trycloudflare.com"
     }
   ]
 }
