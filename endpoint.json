@@ -1,7 +1,7 @@
 {
-  "base": "https://auburn-consumers-plenty-neo.trycloudflare.com",
+  "base": "https://envelope-workout-strand-karen.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T05:47:57Z",
+  "updated": "2026-12-07T05:48:37Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://auburn-consumers-plenty-neo.trycloudflare.com"
+      "base": "https://envelope-workout-strand-karen.trycloudflare.com"
     }
   ]
 }
