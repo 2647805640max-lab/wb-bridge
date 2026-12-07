@@ -1,7 +1,7 @@
 {
-  "base": "https://drop-mainstream-sailing-performer.trycloudflare.com",
+  "base": "https://stuff-columbus-clinical-putting.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T01:57:03Z",
+  "updated": "2026-12-07T02:30:09Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://drop-mainstream-sailing-performer.trycloudflare.com"
+      "base": "https://stuff-columbus-clinical-putting.trycloudflare.com"
     }
   ]
 }
