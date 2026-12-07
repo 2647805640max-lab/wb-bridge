@@ -1,7 +1,7 @@
 {
-  "base": "https://construction-performer-explanation-flush.trycloudflare.com",
+  "base": "https://tan-often-better-responded.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T02:43:19Z",
+  "updated": "2026-12-07T02:47:20Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://construction-performer-explanation-flush.trycloudflare.com"
+      "base": "https://tan-often-better-responded.trycloudflare.com"
     }
   ]
 }
