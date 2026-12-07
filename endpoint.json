@@ -1,7 +1,7 @@
 {
-  "base": "https://royalty-harley-circuit-dakota.trycloudflare.com",
+  "base": "https://drop-mainstream-sailing-performer.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T01:56:22Z",
+  "updated": "2026-12-07T01:57:03Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://royalty-harley-circuit-dakota.trycloudflare.com"
+      "base": "https://drop-mainstream-sailing-performer.trycloudflare.com"
     }
   ]
 }
