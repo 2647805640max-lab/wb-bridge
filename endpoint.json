@@ -1,7 +1,7 @@
 {
-  "base": "https://focuses-pros-rachel-gets.trycloudflare.com",
+  "base": "https://shopzilla-illinois-brief-toddler.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T17:13:55Z",
+  "updated": "2026-12-07T17:14:39Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://focuses-pros-rachel-gets.trycloudflare.com"
+      "base": "https://shopzilla-illinois-brief-toddler.trycloudflare.com"
     }
   ]
 }
