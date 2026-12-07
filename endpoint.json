@@ -1,7 +1,7 @@
 {
-  "base": "https://www-theory-reasons-belief.trycloudflare.com",
+  "base": "https://wallace-intimate-directory-peer.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T03:57:35Z",
+  "updated": "2026-12-07T03:58:18Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://www-theory-reasons-belief.trycloudflare.com"
+      "base": "https://wallace-intimate-directory-peer.trycloudflare.com"
     }
   ]
 }
