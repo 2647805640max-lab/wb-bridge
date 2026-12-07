@@ -1,7 +1,7 @@
 {
-  "base": "https://hip-bite-connector-assignment.trycloudflare.com",
+  "base": "https://irrigation-washington-kong-avi.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T08:16:25Z",
+  "updated": "2026-12-07T08:21:03Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://hip-bite-connector-assignment.trycloudflare.com"
+      "base": "https://irrigation-washington-kong-avi.trycloudflare.com"
     }
   ]
 }
