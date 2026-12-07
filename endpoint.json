@@ -1,7 +1,7 @@
 {
-  "base": "https://bolt-heavily-immune-lbs.trycloudflare.com",
+  "base": "https://videos-character-census-induction.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T05:11:31Z",
+  "updated": "2026-12-07T05:15:47Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://bolt-heavily-immune-lbs.trycloudflare.com"
+      "base": "https://videos-character-census-induction.trycloudflare.com"
     }
   ]
 }
