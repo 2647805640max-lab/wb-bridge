@@ -1,7 +1,7 @@
 {
-  "base": "https://votes-listing-valium-forms.trycloudflare.com",
+  "base": "https://portion-highlight-ball-trackback.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T03:51:20Z",
+  "updated": "2026-12-07T03:52:03Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://votes-listing-valium-forms.trycloudflare.com"
+      "base": "https://portion-highlight-ball-trackback.trycloudflare.com"
     }
   ]
 }
