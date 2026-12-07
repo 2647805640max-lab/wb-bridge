@@ -1,7 +1,7 @@
 {
-  "base": "https://scoring-interesting-cheque-showed.trycloudflare.com",
+  "base": "https://revolution-voters-region-villages.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T04:09:55Z",
+  "updated": "2026-12-07T04:10:57Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://scoring-interesting-cheque-showed.trycloudflare.com"
+      "base": "https://revolution-voters-region-villages.trycloudflare.com"
     }
   ]
 }
