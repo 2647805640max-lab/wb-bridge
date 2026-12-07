@@ -1,7 +1,7 @@
 {
-  "base": "https://stuff-columbus-clinical-putting.trycloudflare.com",
+  "base": "https://scenic-economies-kick-shorts.trycloudflare.com",
   "model": "qwen36",
-  "updated": "2026-12-07T02:30:09Z",
+  "updated": "2026-12-07T02:41:38Z",
   "candidates": [
     {
       "name": "tailscale",
@@ -9,7 +9,7 @@
     },
     {
       "name": "tunnel",
-      "base": "https://stuff-columbus-clinical-putting.trycloudflare.com"
+      "base": "https://scenic-economies-kick-shorts.trycloudflare.com"
     }
   ]
 }
