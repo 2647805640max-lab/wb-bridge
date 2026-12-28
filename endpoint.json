@@ -1,11 +1,11 @@
 {
-  "base": "https://104.223.115.5.sslip.io:8443",
-  "model": "qwen36",
-  "updated": "2026-12-08T03:31:47Z",
+  "base": "https://wbapi.club",
+  "model": "qwen4",
+  "updated": "2026-12-28T12:14:00Z",
   "candidates": [
     {
       "name": "tls",
-      "base": "https://104.223.115.5.sslip.io:8443"
+      "base": "https://wbapi.club"
     },
     {
       "name": "tailscale",
